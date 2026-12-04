@@ -1,0 +1,8 @@
+# 弹幕伴玩 W2 演示事件脚本（按 t 秒推进）
+{"game":"arknights","kind":"battle_start","fields":{"stage":"DEMO-EX-8"},"t":0.0}
+{"game":"arknights","kind":"state_sync","fields":{"hp_ratio":1.0},"t":0.05}
+{"game":"arknights","kind":"story_line","fields":{"story_id":"demo_ch1","line_index":1},"t":0.25}
+{"game":"arknights","kind":"hp_change","fields":{"hp_ratio":0.18},"t":0.85}
+{"game":"arknights","kind":"death","fields":{"cause":"高能源石虫自爆"},"t":1.20}
+{"game":"arknights","kind":"death","fields":{"cause":"漏怪翻车"},"t":2.90}
+{"game":"arknights","kind":"stage_clear","fields":{"stars":3},"t":4.20}

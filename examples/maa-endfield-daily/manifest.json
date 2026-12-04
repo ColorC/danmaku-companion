@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "maa-endfield-daily",
+  "name": "终末地 MaaEnd 日常联动伴玩规则包",
+  "version": "0.1.0",
+  "game": "endfield",
+  "description": "面向 MaaEnd（MaaFramework 插件模式，零二次截图与 OCR）的日常任务与通用识别伴玩弹幕规则包：响应任务启停、好友访问、帝江号/信用商店/配送/日常领奖及通用 OCR 命中事件。",
+  "authors": ["danmaku-companion"],
+  "license": "MIT OR Apache-2.0",
+  "tracks": {
+    "rules": "rules.json"
+  }
+}

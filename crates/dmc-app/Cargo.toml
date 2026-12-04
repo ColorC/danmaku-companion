@@ -1,0 +1,43 @@
+[package]
+name = "dmc-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Main CLI and runtime host (dmc.exe) wiring dmc-core, dmc-audio, and dmc-overlay"
+
+[lib]
+name = "dmc_app"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dmc"
+path = "src/main.rs"
+
+[[bin]]
+name = "dmc-console"
+path = "src/bin/dmc_console.rs"
+
+[dependencies]
+dmc-core.workspace = true
+dmc-signal.workspace = true
+dmc-audio.workspace = true
+dmc-overlay.workspace = true
+dmc-pack.workspace = true
+dmc-align.workspace = true
+dmc-capture.workspace = true
+dmc-ocr.workspace = true
+dmc-maa-plugin.workspace = true
+dmc-custom-signal.workspace = true
+clap.workspace = true
+crossbeam-channel.workspace = true
+image.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows.workspace = true
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,233 @@
+[
+  {
+    "id": "laugh_on_mission_failed_ocr",
+    "name": "作战失败/行动失败爆笑（OCR 触发）",
+    "description": "当画面 OCR 检测到真正结算的失败画面（「任务失败 / 行动失败 / 作战失败 / MISSION FAILED / MISSIONFAILED / 联系中断 / 全军覆没 / 战斗失败 / 挑战失败 / YOU DIED / YOUDIED / DEFEAT」，排除「是否放弃行动？」等撤退确认框）时，播放大笑音效、弹出右下角与滚动大笑表情包并刷嘲讽弹幕",
+    "tags": ["laugh_on_death", "failure", "sfx", "sticker"],
+    "event_kinds": ["ocr_hit"],
+    "conditions": [
+      {
+        "type": "field",
+        "field": "text",
+        "source": "event",
+        "op": "contains_any",
+        "value": [
+          "任务失败",
+          "行动失败",
+          "作战失败",
+          "MISSION FAILED",
+          "MISSIONFAILED",
+          "联系中断",
+          "全军覆没",
+          "战斗失败",
+          "挑战失败",
+          "YOU DIED",
+          "YOUDIED",
+          "DEFEAT"
+        ]
+      },
+      {
+        "type": "not",
+        "condition": {
+          "type": "field",
+          "field": "text",
+          "source": "event",
+          "op": "contains_any",
+          "value": [
+            "是否放弃",
+            "确认放弃",
+            "确定放弃",
+            "是否退出",
+            "确认退出",
+            "确定退出"
+          ]
+        }
+      }
+    ],
+    "probability": 1.0,
+    "cooldown_secs": 18.0,
+    "priority": 98,
+    "enabled": true,
+    "seed_on_first_feed": false,
+    "actions": [
+      {
+        "kind": "audio",
+        "track": "sfx",
+        "asset": "assets/laugh.wav",
+        "volume_db": 0.0,
+        "delay_secs": 0.0
+      },
+      {
+        "kind": "image",
+        "asset": "assets/laugh.png",
+        "placement": {
+          "type": "corner",
+          "corner": "bottom_right",
+          "margin_px": 28.0
+        },
+        "width": 168.0,
+        "height": 168.0,
+        "duration_secs": 4.8,
+        "delay_secs": 0.0,
+        "opacity": 0.98
+      },
+      {
+        "kind": "image",
+        "asset": "assets/laugh.png",
+        "placement": {
+          "type": "scroll"
+        },
+        "width": 72.0,
+        "height": 72.0,
+        "duration_secs": 6.0,
+        "delay_secs": 0.15,
+        "opacity": 0.95
+      },
+      {
+        "kind": "danmaku_pool",
+        "count": 3,
+        "stagger_secs": 0.25,
+        "choices": [
+          {
+            "text": "哈哈哈哈哈 行动失败！！（大笑音效已响）",
+            "weight": 2.4,
+            "mode": "top",
+            "color": "#FFD700",
+            "font_size": 25.0,
+            "delay_secs": 0.0,
+            "duration_secs": 4.2
+          },
+          {
+            "text": "草，经典的零帧翻车，建议再试一把",
+            "weight": 1.8,
+            "mode": "scroll",
+            "color": "#FFFFFF",
+            "font_size": 22.0,
+            "delay_secs": 0.0
+          },
+          {
+            "text": "233333 笑声虽迟但到",
+            "weight": 1.6,
+            "mode": "scroll",
+            "color": "#66F0FF",
+            "font_size": 22.0,
+            "delay_secs": 0.0
+          },
+          {
+            "text": "刚才谁立 flag 说稳过的？",
+            "weight": 1.4,
+            "mode": "scroll",
+            "color": "#FF9E80",
+            "font_size": 22.0,
+            "delay_secs": 0.0
+          },
+          {
+            "text": "这把不算，热身局热身局！",
+            "weight": 1.2,
+            "mode": "bottom",
+            "color": "#FFD700",
+            "font_size": 22.0,
+            "delay_secs": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "laugh_on_life_zero_hud",
+    "name": "目标生命归零爆笑（HUD 数值触发）",
+    "description": "当方舟顶部目标生命值（life_points）跌至 0 时触发大笑音效与表情包",
+    "tags": ["laugh_on_death", "failure", "sfx", "sticker"],
+    "game": "arknights",
+    "event_kinds": ["ocr_hud"],
+    "conditions": [
+      {
+        "type": "threshold_crossed",
+        "field": "life_points",
+        "direction": "below",
+        "threshold": 0.0
+      }
+    ],
+    "probability": 1.0,
+    "cooldown_secs": 20.0,
+    "priority": 97,
+    "enabled": true,
+    "seed_on_first_feed": true,
+    "actions": [
+      {
+        "kind": "audio",
+        "track": "sfx",
+        "asset": "assets/laugh.wav",
+        "volume_db": 0.0,
+        "delay_secs": 0.0
+      },
+      {
+        "kind": "image",
+        "asset": "assets/laugh.png",
+        "placement": {
+          "type": "corner",
+          "corner": "bottom_right",
+          "margin_px": 28.0
+        },
+        "width": 168.0,
+        "height": 168.0,
+        "duration_secs": 4.8,
+        "delay_secs": 0.0,
+        "opacity": 0.98
+      },
+      {
+        "kind": "danmaku",
+        "text": "蓝门失守归零啦！！哈哈哈",
+        "mode": "top",
+        "color": "#FF6B6B",
+        "font_size": 25.0,
+        "delay_secs": 0.0,
+        "duration_secs": 4.0
+      }
+    ]
+  },
+  {
+    "id": "laugh_on_operator_down_event",
+    "name": "通用死亡/倒下事件爆笑",
+    "description": "兼容 mod/IPC/脚本直推的 death 事件（如边狱巴士或回放脚本）",
+    "tags": ["laugh_on_death", "sfx", "sticker"],
+    "event_kinds": ["death"],
+    "conditions": [],
+    "probability": 1.0,
+    "cooldown_secs": 5.0,
+    "priority": 95,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "audio",
+        "track": "sfx",
+        "asset": "assets/laugh.wav",
+        "volume_db": 0.0,
+        "delay_secs": 0.0
+      },
+      {
+        "kind": "image",
+        "asset": "assets/laugh.png",
+        "placement": {
+          "type": "corner",
+          "corner": "bottom_right",
+          "margin_px": 28.0
+        },
+        "width": 160.0,
+        "height": 160.0,
+        "duration_secs": 4.5,
+        "delay_secs": 0.0,
+        "opacity": 0.98
+      },
+      {
+        "kind": "danmaku",
+        "text": "哈哈哈哈 又倒下啦！",
+        "mode": "top",
+        "color": "#FFD700",
+        "font_size": 24.0,
+        "delay_secs": 0.0,
+        "duration_secs": 3.8
+      }
+    ]
+  }
+]

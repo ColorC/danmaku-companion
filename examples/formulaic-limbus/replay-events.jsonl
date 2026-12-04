@@ -1,0 +1,15 @@
+{"source":"capture_ocr","game":"limbus","kind":"ocr_hud","fields":{"turn":1,"sp":0,"floor":3},"t":1.0}
+{"source":"capture_ocr","game":"limbus","kind":"ocr_hit","fields":{"roi_name":"center_clash","text":"商店 E.G.O饰品 合成 经费 420","conf":0.96},"t":5.0}
+{"source":"capture_ocr","game":"limbus","kind":"ocr_hit","fields":{"roi_name":"center_clash","text":"刷新商店 经费 380","conf":0.95},"t":10.0}
+{"source":"capture_ocr","game":"limbus","kind":"ocr_hit","fields":{"roi_name":"center_clash","text":"刷新商店 经费 330","conf":0.95},"t":14.0}
+{"source":"capture_ocr","game":"limbus","kind":"ocr_hit","fields":{"roi_name":"center_clash","text":"刷新商店 经费 280","conf":0.94},"t":18.0}
+{"source":"capture_ocr","game":"limbus","kind":"ocr_hit","fields":{"roi_name":"top_banner","text":"主题卡包 第4层 危险度提升","conf":0.97},"t":35.0}
+{"source":"capture_ocr","game":"limbus","kind":"ocr_hit","fields":{"roi_name":"center_clash","text":"胜率 必胜","conf":0.98},"t":50.0}
+{"source":"capture_ocr","game":"limbus","kind":"ocr_hit","fields":{"roi_name":"top_banner","text":"大败 不可摧毁硬币","conf":0.95},"t":68.0}
+{"source":"capture_ocr","game":"limbus","kind":"ocr_hit","fields":{"roi_name":"top_banner","text":"E.G.O 液袋 觉醒","conf":0.96},"t":75.0}
+{"source":"capture_ocr","game":"limbus","kind":"roi_change","fields":{"roi_name":"center_clash","diff_ratio":0.52,"diff_mad":41.2},"t":77.0}
+{"source":"capture_ocr","game":"limbus","kind":"roi_change","fields":{"roi_name":"center_clash","diff_ratio":0.49,"diff_mad":38.7},"t":79.0}
+{"source":"capture_ocr","game":"limbus","kind":"ocr_hit","fields":{"roi_name":"center_clash","text":"混乱+ 致命","conf":0.97},"t":84.0}
+{"source":"capture_ocr","game":"limbus","kind":"ocr_hud","fields":{"turn":8,"sp":-26,"floor":4},"t":110.0}
+{"source":"capture_ocr","game":"limbus","kind":"ocr_hit","fields":{"roi_name":"top_banner","text":"胜利 镜像迷宫通关","conf":0.99},"t":145.0}
+{"source":"capture_ocr","game":"limbus","kind":"ocr_hit","fields":{"roi_name":"top_banner","text":"失败 全员阵亡","conf":0.99},"t":170.0}

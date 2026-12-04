@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "formulaic-arknights",
+  "name": "明日方舟公式化弹幕规则包（战斗通用 + 集成战略肉鸽）",
+  "version": "0.1.0",
+  "game": "arknights",
+  "description": "基于 8 个 B 站明日方舟高难主线/危机合约/集成战略肉鸽视频，由同源 PP-OCR、区域帧差与 Gemini 3 Flash 多模态归因归纳的 34 条运行时可执行规则（18 条战斗通用 + 16 条肉鸽专项）。",
+  "authors": [
+    "danmaku-companion",
+    "W5a-formulaic-pipeline"
+  ],
+  "license": "MIT OR Apache-2.0",
+  "sources": [
+    {
+      "title": "H15-4，但是2019年",
+      "url": "https://www.bilibili.com/video/BV1MioEYnEZh",
+      "author": "金乌___",
+      "note": "主线高难归纳语料"
+    },
+    {
+      "title": "JT8-3突袭平民攻略",
+      "url": "https://www.bilibili.com/video/BV1i5411L7QL",
+      "author": "魔法Zc目录",
+      "note": "主线高难归纳语料"
+    },
+    {
+      "title": "弧光作战旧约登顶830",
+      "url": "https://www.bilibili.com/video/BV1qyYpz4EuY",
+      "author": "黑蓑影卫攻略组",
+      "note": "危机合约归纳语料"
+    },
+    {
+      "title": "涤墨作战920分登顶",
+      "url": "https://www.bilibili.com/video/BV1kUT16QErP",
+      "author": "星海攻略组",
+      "note": "危机合约归纳语料"
+    },
+    {
+      "title": "全预备干员无漏n18五结局不容拒绝",
+      "url": "https://www.bilibili.com/video/BV171F7eKEh7",
+      "author": "夹子夹纸",
+      "note": "集成战略肉鸽归纳语料"
+    },
+    {
+      "title": "4分钟速通萨卡兹肉鸽",
+      "url": "https://www.bilibili.com/video/BV1KU411S7bF",
+      "author": "苦力怕到此一游",
+      "note": "集成战略肉鸽归纳语料"
+    },
+    {
+      "title": "水月肉鸽，是给人玩的吗？",
+      "url": "https://www.bilibili.com/video/BV1Xt4y1w7o6",
+      "author": "豆角豆莎",
+      "note": "集成战略肉鸽归纳语料"
+    },
+    {
+      "title": "界园肉鸽 全程无人 N15 二结局",
+      "url": "https://www.bilibili.com/video/BV1Z98dzUERr",
+      "author": "令和攻略组",
+      "note": "集成战略肉鸽归纳语料"
+    }
+  ],
+  "tracks": {
+    "rules": "rules.json",
+    "pools": "entity_pools.sample.json"
+  },
+  "reweight": {
+    "by": "R2 tools/formulaic/reweight_by_casual.py",
+    "casual_videos": [
+      "BV117d7BFEKD",
+      "BV1DiHK6tEdw",
+      "BV1Fh4y1C7vw",
+      "BV1Ux421y7Y2",
+      "BV1XjLf68Eaw",
+      "BV1b6HS6yEWJ",
+      "BV1fZ4y1n7oD",
+      "BV1sL41147Es"
+    ],
+    "rule": "factor = sqrt(casual share / elite share), clamp [0.5, 2.0], min evidence 5",
+    "templates_changed": 52,
+    "lines_added": 6
+  }
+}

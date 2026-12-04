@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "demo-original-story",
+  "name": "示例：原创短剧情《末班车》伴玩包",
+  "version": "1.0.0",
+  "game": "generic",
+  "description": "一段 6 句台词的原创短剧情，配原创剧情弹幕（按台词锚点回放）和三条公式化规则（开战、失败、通关）。全部文字为本项目原创，不含任何视频、音频或网站弹幕原文，用来演示内容包格式和 dmc replay。",
+  "authors": [
+    "danmaku-companion"
+  ],
+  "license": "CC0-1.0",
+  "sources": [
+    {
+      "title": "原创示例内容",
+      "note": "台词与弹幕均为本项目自写，可随意复制改编"
+    }
+  ],
+  "tracks": {
+    "rules": "rules.json",
+    "fixed_danmaku": "fixed_danmaku.jsonl"
+  }
+}

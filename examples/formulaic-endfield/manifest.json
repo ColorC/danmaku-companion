@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "formulaic-endfield",
+  "name": "明日方舟：终末地战斗公式化弹幕规则包",
+  "version": "0.1.0",
+  "game": "endfield",
+  "description": "基于 2 个 B 站终末地高难 BOSS 战（阿莱克琉斯、白垩界卫）视频，经同源 PP-OCR、区域帧差与 Gemini 3 Flash 多模态归因归纳的 12 条运行时可执行规则。",
+  "authors": [
+    "danmaku-companion",
+    "W5a-formulaic-pipeline"
+  ],
+  "license": "MIT OR Apache-2.0",
+  "sources": [
+    {
+      "title": "全网首发！终末地新版本阿莱克琉斯boss战",
+      "url": "https://www.bilibili.com/video/BV1MNK36cEXP",
+      "author": "SC0N",
+      "note": "终末地 Boss 战归纳语料"
+    },
+    {
+      "title": "「白垩界卫」BOSS战机制详解攻略",
+      "url": "https://www.bilibili.com/video/BV19kzzBeEqk",
+      "author": "子言姐姐",
+      "note": "终末地 Boss 战归纳语料"
+    }
+  ],
+  "tracks": {
+    "rules": "rules.json"
+  }
+}

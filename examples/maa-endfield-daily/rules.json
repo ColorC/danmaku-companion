@@ -1,0 +1,270 @@
+[
+  {
+    "id": "maa_ef_task_starting",
+    "name": "MaaEnd 任务启动播报",
+    "description": "MaaEnd 开始执行日常子任务时，直接由插件 Tasker 回调触发弹幕（零截图）",
+    "tags": ["maa_endfield", "task"],
+    "game": "endfield",
+    "event_kinds": ["maa.task.state"],
+    "conditions": [
+      {
+        "type": "field",
+        "field": "state",
+        "source": "event",
+        "op": "eq",
+        "value": "starting"
+      }
+    ],
+    "probability": 1.0,
+    "cooldown_secs": 4.0,
+    "priority": 85,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "danmaku_pool",
+        "count": 2,
+        "stagger_secs": 0.35,
+        "choices": [
+          {
+            "text": "MaaEnd 开工啦！当前任务：{entry}",
+            "weight": 2.4,
+            "mode": "top",
+            "color": "#66F0FF",
+            "font_size": 23.0,
+            "delay_secs": 0.0,
+            "duration_secs": 3.8
+          },
+          {
+            "text": "解放双手，全自动终末地日常启动！",
+            "weight": 1.8,
+            "mode": "scroll",
+            "color": "#FFFFFF",
+            "font_size": 21.0,
+            "delay_secs": 0.0
+          },
+          {
+            "text": "插件零二次截图已就绪，坐等收菜",
+            "weight": 1.5,
+            "mode": "scroll",
+            "color": "#FFD700",
+            "font_size": 21.0,
+            "delay_secs": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maa_ef_task_succeeded",
+    "name": "MaaEnd 任务完成祝贺",
+    "description": "MaaEnd 单个日常子任务完成时弹出庆祝弹幕",
+    "tags": ["maa_endfield", "task"],
+    "game": "endfield",
+    "event_kinds": ["maa.task.state"],
+    "conditions": [
+      {
+        "type": "field",
+        "field": "state",
+        "source": "event",
+        "op": "eq",
+        "value": "succeeded"
+      }
+    ],
+    "probability": 1.0,
+    "cooldown_secs": 4.0,
+    "priority": 88,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "danmaku_pool",
+        "count": 2,
+        "stagger_secs": 0.3,
+        "choices": [
+          {
+            "text": "稳！MaaEnd 已完成：{entry}",
+            "weight": 2.2,
+            "mode": "top",
+            "color": "#69F0AE",
+            "font_size": 23.0,
+            "delay_secs": 0.0,
+            "duration_secs": 3.8
+          },
+          {
+            "text": "丝滑收工，这波电子帕鲁很称职",
+            "weight": 1.6,
+            "mode": "scroll",
+            "color": "#FFFFFF",
+            "font_size": 21.0,
+            "delay_secs": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maa_ef_visit_friends_or_base",
+    "name": "好友/基建/帝江号互动",
+    "description": "MaaEnd 命中好友访问、帝江号或会客/生产辅助相关节点或 OCR 文案时触发",
+    "tags": ["maa_endfield", "daily"],
+    "game": "endfield",
+    "event_kinds": ["maa.recognition.hit", "ocr_hit"],
+    "conditions": [
+      {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "field",
+            "field": "node",
+            "source": "event",
+            "op": "contains_any",
+            "value": ["Friend", "Visit", "Dijiang", "Credit", "Shop", "Delivery", "Daily", "Start", "Login", "Main"]
+          },
+          {
+            "type": "field",
+            "field": "text",
+            "source": "event",
+            "op": "contains_any",
+            "value": ["开始游戏", "进入游戏", "点击进入", "帝江号", "好友", "信用", "配送", "每日", "领取", "确认", "采购", "协议", "管理员"]
+          }
+        ]
+      }
+    ],
+    "probability": 1.0,
+    "cooldown_secs": 5.0,
+    "priority": 80,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "danmaku_pool",
+        "count": 2,
+        "stagger_secs": 0.35,
+        "choices": [
+          {
+            "text": "管理员上线收菜啦！（识别命中：{node}）",
+            "weight": 2.2,
+            "mode": "scroll",
+            "color": "#FFD700",
+            "font_size": 22.0,
+            "delay_secs": 0.0
+          },
+          {
+            "text": "零开销白嫖 MaaEnd 识别流，丝滑",
+            "weight": 1.8,
+            "mode": "scroll",
+            "color": "#66F0FF",
+            "font_size": 21.0,
+            "delay_secs": 0.0
+          },
+          {
+            "text": "电子帕鲁正在勤恳清日常中……",
+            "weight": 1.6,
+            "mode": "scroll",
+            "color": "#FFFFFF",
+            "font_size": 21.0,
+            "delay_secs": 0.0
+          },
+          {
+            "text": "帝江号基建大师上线",
+            "weight": 1.4,
+            "mode": "scroll",
+            "color": "#69F0AE",
+            "font_size": 21.0,
+            "delay_secs": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maa_ef_recognition_pulse",
+    "name": "MaaEnd 识别命中实况吐槽",
+    "description": "兜底捕捉 MaaEnd 任意成功识别节点（带冷却防刷屏），实时反馈自动挂机进度",
+    "tags": ["maa_endfield", "recognition"],
+    "game": "endfield",
+    "event_kinds": ["maa.recognition.hit"],
+    "conditions": [],
+    "probability": 1.0,
+    "cooldown_secs": 6.0,
+    "priority": 50,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "danmaku_pool",
+        "count": 2,
+        "stagger_secs": 0.4,
+        "choices": [
+          {
+            "text": "[MAA 识别] {node} ({algorithm}) 命中！",
+            "weight": 2.0,
+            "mode": "scroll",
+            "color": "#FFFFFF",
+            "font_size": 21.0,
+            "delay_secs": 0.0
+          },
+          {
+            "text": "这一步自动识别稳稳拿捏",
+            "weight": 1.6,
+            "mode": "scroll",
+            "color": "#66F0FF",
+            "font_size": 21.0,
+            "delay_secs": 0.0
+          },
+          {
+            "text": "看机器人打日常比自己打还解压",
+            "weight": 1.5,
+            "mode": "scroll",
+            "color": "#FFD700",
+            "font_size": 21.0,
+            "delay_secs": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maa_ef_action_click_feedback",
+    "name": "MaaEnd 自动操作点击反馈",
+    "description": "当 MaaEnd 连续完成点击/滑动动作时弹出轻量陪伴弹幕",
+    "tags": ["maa_endfield", "action"],
+    "game": "endfield",
+    "event_kinds": ["maa.action.done"],
+    "conditions": [
+      {
+        "type": "field",
+        "field": "action",
+        "source": "event",
+        "op": "ne",
+        "value": "DoNothing"
+      }
+    ],
+    "probability": 1.0,
+    "cooldown_secs": 8.0,
+    "priority": 45,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "danmaku_pool",
+        "count": 1,
+        "stagger_secs": 0.2,
+        "choices": [
+          {
+            "text": "自动执行 {action} -> {node}",
+            "weight": 2.0,
+            "mode": "scroll",
+            "color": "#E0F7FA",
+            "font_size": 20.0,
+            "delay_secs": 0.0
+          },
+          {
+            "text": "手速比我还快，点赞",
+            "weight": 1.5,
+            "mode": "scroll",
+            "color": "#FFFFFF",
+            "font_size": 20.0,
+            "delay_secs": 0.0
+          }
+        ]
+      }
+    ]
+  }
+]

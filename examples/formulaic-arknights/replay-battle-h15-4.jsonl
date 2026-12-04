@@ -1,0 +1,810 @@
+# 真实视频时间线事件脚本：明日方舟 H15-4（BV1MioEYnEZh，同源 PP-OCR + 区域帧差摘录）
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8588, "diff_mad": 50.63}, "t": 9.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8723, "diff_mad": 83.01}, "t": 10.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9071, "diff_mad": 77.7}, "t": 11.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 0, "enemy_total": 37, "enemy_remaining": 37, "enemy_progress": 0.0, "dp_cost": 12, "deploy_limit": 8}, "t": 11.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.729, "diff_mad": 30.77}, "t": 12.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 0, "enemy_total": 37, "enemy_remaining": 37, "enemy_progress": 0.0, "dp_cost": 12}, "t": 12.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8639, "diff_mad": 71.83}, "t": 13.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 0, "enemy_total": 37, "enemy_remaining": 37, "enemy_progress": 0.0, "dp_cost": 12}, "t": 13.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7975, "diff_mad": 53.6}, "t": 14.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 生命 天赋 1950/1950 PAUSE 暂停中-- 手动触发 攻击力170%的法术伤害，并令击中目标晕眩3秒 立即获得12点费用；对周围所有敌人造成两次相当于", "conf": 0.9762, "diff_ratio": 0.7975}, "t": 14.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 0, "enemy_total": 37, "enemy_remaining": 37, "enemy_progress": 0.0, "dp_cost": 12}, "t": 14.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8963, "diff_mad": 79.38}, "t": 15.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 0, "enemy_total": 37, "enemy_remaining": 37, "enemy_progress": 0.0, "dp_cost": 2, "deploy_limit": 7}, "t": 15.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 0, "enemy_total": 37, "enemy_remaining": 37, "enemy_progress": 0.0, "dp_cost": 19}, "t": 17.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 0, "enemy_total": 37, "enemy_remaining": 37, "enemy_progress": 0.0, "dp_cost": 10}, "t": 19.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8628, "diff_mad": 67.79}, "t": 20.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 0, "enemy_total": 37, "enemy_remaining": 37, "enemy_progress": 0.0, "dp_cost": 11}, "t": 20.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9112, "diff_mad": 82.51}, "t": 21.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 生命 天赋 1743/1743 PAUSE ---暂停中-- 手动触发15秒 攻击力+130%，攻击范围增大，攻击间隔大幅度缩 短，攻击变为随机对攻击范围内至多6个敌人发射熔", "conf": 0.9769, "diff_ratio": 0.9112}, "t": 21.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 0, "enemy_total": 37, "enemy_remaining": 37, "enemy_progress": 0.0, "dp_cost": 24}, "t": 21.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7228, "diff_mad": 37.11}, "t": 22.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "3 PAUSE ---暂停中--", "conf": 0.9059, "diff_ratio": 0.7228}, "t": 22.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 0, "enemy_total": 37, "enemy_remaining": 37, "enemy_progress": 0.0, "dp_cost": 5, "deploy_limit": 6}, "t": 22.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9313, "diff_mad": 64.66}, "t": 23.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibil", "conf": 0.8671, "diff_ratio": 0.9313}, "t": 23.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEITY 0/37", "conf": 0.9239, "diff_ratio": 0.9313}, "t": 23.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_right", "text": "2X", "conf": 0.912, "diff_ratio": 0.9313}, "t": 23.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PRTS将存储数据中罗德岛的熟悉 之物变成了实体的威胁，绝对理性 的机械不会理解何为恐惧。", "conf": 0.9939, "diff_ratio": 0.9313}, "t": 23.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "冰15 16", "conf": 0.8306, "diff_ratio": 0.9313}, "t": 23.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "剩余可放置角色： 18 18", "conf": 0.9812, "diff_ratio": 0.9313}, "t": 23.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 0, "enemy_total": 37, "enemy_remaining": 37, "enemy_progress": 0.0, "dp_cost": 18, "deploy_limit": 18}, "t": 23.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1554, "diff_mad": 10.76}, "t": 33.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 1, "enemy_total": 37, "enemy_remaining": 36, "enemy_progress": 0.027, "dp_cost": 11}, "t": 33.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1634, "diff_mad": 11.48}, "t": 34.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 1, "enemy_total": 37, "enemy_remaining": 36, "enemy_progress": 0.027, "dp_cost": 13}, "t": 34.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 1, "enemy_total": 37, "enemy_remaining": 36, "enemy_progress": 0.027, "dp_cost": 17}, "t": 36.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 1, "enemy_total": 37, "enemy_remaining": 36, "enemy_progress": 0.027, "dp_cost": 21}, "t": 38.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9019, "diff_mad": 79.05}, "t": 40.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 生命 天赋 1520/1520 PAUSE 暂停中 手动触发 自身和攻击范围内随机一名我方单位获得以下状态： 攻击力+90%，每秒流失3%最大生命值，持续15秒", "conf": 0.9965, "diff_ratio": 0.9019}, "t": 40.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 1, "enemy_total": 37, "enemy_remaining": 36, "enemy_progress": 0.027, "dp_cost": 18, "deploy_limit": 18}, "t": 40.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.5883, "diff_mad": 24.09}, "t": 41.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "拖回中心区城消 特性 1520/1520 PAUSE 暂停中 攻击力+90%，每秒流失3%最大生命值，持续15秒 自身和攻击范围内随机一名我方单位获得以下状态：", "conf": 0.9782, "diff_ratio": 0.5883}, "t": 41.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 1, "enemy_total": 37, "enemy_remaining": 36, "enemy_progress": 0.027, "dp_cost": 18, "deploy_limit": 5}, "t": 41.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9027, "diff_mad": 87.0}, "t": 42.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 1, "enemy_total": 37, "enemy_remaining": 36, "enemy_progress": 0.027, "dp_cost": 5, "deploy_limit": 4}, "t": 42.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8716, "diff_mad": 76.44}, "t": 44.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 1, "enemy_total": 37, "enemy_remaining": 36, "enemy_progress": 0.027, "life_points": 3, "dp_cost": 7}, "t": 44.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8695, "diff_mad": 76.0}, "t": 45.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 1, "enemy_total": 37, "enemy_remaining": 36, "enemy_progress": 0.027, "dp_cost": 7}, "t": 45.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9003, "diff_mad": 77.9}, "t": 46.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 生命 天赋 1673/1673 PAUSE 暂停中 自动触发15秒 攻击变为5连射，攻击间隔一定程度缩短，攻击力提", "conf": 0.9961, "diff_ratio": 0.9003}, "t": 46.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 1, "enemy_total": 37, "enemy_remaining": 36, "enemy_progress": 0.027, "dp_cost": 20}, "t": 46.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9039, "diff_mad": 77.09}, "t": 47.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibii", "conf": 0.8596, "diff_ratio": 0.9039}, "t": 47.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEITY 1/37", "conf": 0.873, "diff_ratio": 0.9039}, "t": 47.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_right", "text": "2X", "conf": 0.9318, "diff_ratio": 0.9039}, "t": 47.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "剩余可放置角色： 18", "conf": 0.9728, "diff_ratio": 0.9039}, "t": 47.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 1, "enemy_total": 37, "enemy_remaining": 36, "enemy_progress": 0.027, "dp_cost": 18, "deploy_limit": 18}, "t": 47.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8576, "diff_mad": 67.28}, "t": 69.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811}, "t": 69.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 10, "deploy_limit": 3}, "t": 71.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1441, "diff_mad": 10.95}, "t": 72.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 12}, "t": 72.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1687, "diff_mad": 14.22}, "t": 73.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 14}, "t": 73.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1503, "diff_mad": 11.22}, "t": 74.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 16}, "t": 74.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6156, "diff_mad": 40.78}, "t": 76.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 19}, "t": 76.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6845, "diff_mad": 45.08}, "t": 77.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 12, "deploy_limit": 2}, "t": 77.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6006, "diff_mad": 40.23}, "t": 78.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 14}, "t": 78.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1884, "diff_mad": 15.18}, "t": 79.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 16}, "t": 79.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1724, "diff_mad": 15.29}, "t": 80.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 18}, "t": 80.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1998, "diff_mad": 14.58}, "t": 81.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 20}, "t": 81.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1568, "diff_mad": 11.84}, "t": 82.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 22}, "t": 82.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1511, "diff_mad": 11.4}, "t": 83.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 24}, "t": 83.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1503, "diff_mad": 11.65}, "t": 84.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_right", "text": "1X", "conf": 0.8571, "diff_ratio": 0.1503}, "t": 84.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "26 剩余可放置角色：2 入18 16 米25 32.0 9.6", "conf": 0.8926, "diff_ratio": 0.1503}, "t": 84.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 26}, "t": 84.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8842, "diff_mad": 76.26}, "t": 96.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 23}, "t": 96.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8824, "diff_mad": 75.98}, "t": 97.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE -暂停中--", "conf": 0.8754, "diff_ratio": 0.8824}, "t": 97.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 23}, "t": 97.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9478, "diff_mad": 63.49}, "t": 98.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 24}, "t": 98.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.2132, "diff_mad": 16.7}, "t": 99.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 3, "enemy_total": 37, "enemy_remaining": 34, "enemy_progress": 0.0811, "dp_cost": 24}, "t": 99.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1916, "diff_mad": 14.51}, "t": 100.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 4, "enemy_total": 37, "enemy_remaining": 33, "enemy_progress": 0.1081, "dp_cost": 25, "redeploy_cd_count": 2}, "t": 100.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.2046, "diff_mad": 14.49}, "t": 101.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 5, "enemy_total": 37, "enemy_remaining": 32, "enemy_progress": 0.1351, "dp_cost": 26}, "t": 101.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.703, "diff_mad": 46.2}, "t": 102.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 5, "enemy_total": 37, "enemy_remaining": 32, "enemy_progress": 0.1351, "dp_cost": 18}, "t": 102.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6981, "diff_mad": 46.14}, "t": 103.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 6, "enemy_total": 37, "enemy_remaining": 31, "enemy_progress": 0.1622}, "t": 103.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.2083, "diff_mad": 14.78}, "t": 104.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 4}, "t": 104.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1757, "diff_mad": 14.29}, "t": 105.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 5, "deploy_limit": 16}, "t": 105.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1849, "diff_mad": 13.11}, "t": 106.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 16}, "t": 106.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1778, "diff_mad": 11.82}, "t": 107.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 16, "deploy_limit": 1}, "t": 107.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.2035, "diff_mad": 13.68}, "t": 108.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 16, "deploy_limit": 16}, "t": 108.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.2061, "diff_mad": 14.18}, "t": 109.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 16}, "t": 109.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1879, "diff_mad": 14.46}, "t": 110.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 10}, "t": 110.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.222, "diff_mad": 15.61}, "t": 111.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Libii", "conf": 0.8601, "diff_ratio": 0.222}, "t": 111.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "13.9", "conf": 0.9985, "diff_ratio": 0.222}, "t": 111.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "12 剩余可放置角色：2 16 18 35.9 12.6", "conf": 0.945, "diff_ratio": 0.222}, "t": 111.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 12, "deploy_limit": 2, "redeploy_cd_count": 3}, "t": 111.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7906, "diff_mad": 49.11}, "t": 121.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 生命 天赋 3768/3768 PAUSE 暂停中 手动触发30秒 防御力降至0，攻击力+100%，天赋无视防御的概率", "conf": 0.997, "diff_ratio": 0.7906}, "t": 121.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 23, "redeploy_cd_count": 3}, "t": 121.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6998, "diff_mad": 33.31}, "t": 122.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中-", "conf": 0.961, "diff_ratio": 0.6998}, "t": 122.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 16, "deploy_limit": 1}, "t": 122.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6282, "diff_mad": 27.19}, "t": 123.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中", "conf": 0.9899, "diff_ratio": 0.6282}, "t": 123.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 7}, "t": 123.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8267, "diff_mad": 61.25}, "t": 124.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 18}, "t": 124.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8598, "diff_mad": 64.79}, "t": 126.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 10}, "t": 126.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1706, "diff_mad": 11.07}, "t": 127.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 13}, "t": 127.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1691, "diff_mad": 10.51}, "t": 128.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 16}, "t": 128.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.178, "diff_mad": 10.88}, "t": 129.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 19}, "t": 129.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1893, "diff_mad": 13.86}, "t": 130.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 21}, "t": 130.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1803, "diff_mad": 12.25}, "t": 131.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 16}, "t": 131.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8823, "diff_mad": 68.21}, "t": 132.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 25}, "t": 132.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 26, "redeploy_cd_count": 2}, "t": 134.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibili", "conf": 0.8562, "diff_ratio": 0.0754}, "t": 136.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "X 特性 生命 天赋 1880/1880 手动触发30秒 118/120 攻击力+230%，生命上限+100%，攻击范围扩 技能结束后阿米娅强制退出战场", "conf": 0.9314, "diff_ratio": 0.0754}, "t": 136.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "27 剩余可放置角色： 716 入18 23.5 0.2", "conf": 0.9016, "diff_ratio": 0.0754}, "t": 136.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 8, "enemy_total": 37, "enemy_remaining": 29, "enemy_progress": 0.2162, "dp_cost": 27, "redeploy_cd_count": 1}, "t": 136.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9439, "diff_mad": 62.25}, "t": 147.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 9, "enemy_total": 37, "enemy_remaining": 28, "enemy_progress": 0.2432, "dp_cost": 14, "deploy_limit": 16}, "t": 147.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9416, "diff_mad": 61.95}, "t": 148.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 9, "enemy_total": 37, "enemy_remaining": 28, "enemy_progress": 0.2432, "dp_cost": 16}, "t": 148.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 9, "enemy_total": 37, "enemy_remaining": 28, "enemy_progress": 0.2432, "dp_cost": 22}, "t": 150.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.149, "diff_mad": 9.28}, "t": 151.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 9, "enemy_total": 37, "enemy_remaining": 28, "enemy_progress": 0.2432, "dp_cost": 34, "deploy_limit": 1, "redeploy_cd_count": 2}, "t": 151.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1426, "diff_mad": 8.96}, "t": 152.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 9, "enemy_total": 37, "enemy_remaining": 28, "enemy_progress": 0.2432, "dp_cost": 37}, "t": 152.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8722, "diff_mad": 68.62}, "t": 153.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 9, "enemy_total": 37, "enemy_remaining": 28, "enemy_progress": 0.2432}, "t": 153.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8365, "diff_mad": 65.96}, "t": 154.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 9, "enemy_total": 37, "enemy_remaining": 28, "enemy_progress": 0.2432, "dp_cost": 27, "deploy_limit": 2, "redeploy_cd_count": 3}, "t": 154.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8711, "diff_mad": 70.2}, "t": 155.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 9, "enemy_total": 37, "enemy_remaining": 28, "enemy_progress": 0.2432, "dp_cost": 46, "deploy_limit": 1}, "t": 155.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 9, "enemy_total": 37, "enemy_remaining": 28, "enemy_progress": 0.2432, "dp_cost": 52}, "t": 157.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1419, "diff_mad": 9.33}, "t": 159.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 10, "enemy_total": 37, "enemy_remaining": 27, "enemy_progress": 0.2703, "dp_cost": 58}, "t": 159.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.142, "diff_mad": 10.81}, "t": 160.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 10, "enemy_total": 37, "enemy_remaining": 27, "enemy_progress": 0.2703}, "t": 160.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8713, "diff_mad": 68.63}, "t": 161.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 10, "enemy_total": 37, "enemy_remaining": 27, "enemy_progress": 0.2703, "dp_cost": 64}, "t": 161.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8243, "diff_mad": 53.88}, "t": 162.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金鸟 bilibili", "conf": 0.823, "diff_ratio": 0.8243}, "t": 162.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "× 点击取消 特性 生命 天赋 1268/1268 手动触发 成相当于梅尔攻击力600%的法术伤害，并使所有命 立即引爆所有配置的机械水，爆炸时对周围敌人造", "conf": 0.9522, "diff_ratio": 0.8243}, "t": 162.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "被引爆的机械水会被回收 16 9.1", "conf": 0.9733, "diff_ratio": 0.8243}, "t": 162.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "剩余可放置角色： 入24 730 61.8 48.5 50.7", "conf": 0.9474, "diff_ratio": 0.8243}, "t": 162.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 10, "enemy_total": 37, "enemy_remaining": 27, "enemy_progress": 0.2703, "redeploy_cd_count": 4}, "t": 162.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8392, "diff_mad": 57.74}, "t": 210.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 天赋 1950/1950 PAUSE 暂停中-- 手动触发 攻击力170%的法术伤害，并令击中目标晕眩3秒 立即获得12点费用；对周围所有敌人造成两次相当于", "conf": 0.9845, "diff_ratio": 0.8392}, "t": 210.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 28}, "t": 210.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6497, "diff_mad": 27.15}, "t": 211.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 天赋 1950/1950 PAUSE --暂停中- 攻击力170%的法术伤害，并令击中目标晕眩3秒 立即获得12点费用；对周围所有敌人造成两次相当于", "conf": 0.967, "diff_ratio": 0.6497}, "t": 211.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 28}, "t": 211.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8984, "diff_mad": 87.73}, "t": 212.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 27, "deploy_limit": 4}, "t": 212.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1657, "diff_mad": 12.35}, "t": 213.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 27}, "t": 213.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.2115, "diff_mad": 14.65}, "t": 214.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 27, "redeploy_cd_count": 9}, "t": 214.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1931, "diff_mad": 14.99}, "t": 215.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 27, "redeploy_cd_count": 8}, "t": 215.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1488, "diff_mad": 10.49}, "t": 216.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 27}, "t": 216.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1569, "diff_mad": 11.65}, "t": 217.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 27}, "t": 217.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1484, "diff_mad": 12.01}, "t": 219.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 27}, "t": 219.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1683, "diff_mad": 13.36}, "t": 220.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 27, "redeploy_cd_count": 7}, "t": 220.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1808, "diff_mad": 11.65}, "t": 221.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 27, "redeploy_cd_count": 6}, "t": 221.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8831, "diff_mad": 72.9}, "t": 222.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 27}, "t": 222.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8146, "diff_mad": 53.12}, "t": 223.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中-·", "conf": 0.9174, "diff_ratio": 0.8146}, "t": 223.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 27, "deploy_limit": 5}, "t": 223.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.303, "diff_mad": 14.33}, "t": 224.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中--", "conf": 0.9321, "diff_ratio": 0.303}, "t": 224.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 27, "redeploy_cd_count": 4}, "t": 224.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.719, "diff_mad": 35.4}, "t": 225.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEIY 11/37", "conf": 0.9166, "diff_ratio": 0.719}, "t": 225.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "2560/2560 特性 生命 天赋 PAUSE 暂停中--- 手动触发30秒 攻击至多6个目标（视为近距离攻击） 防御力-70%，攻击力+200%，攻击范围扩大，同时", "conf": 0.9726, "diff_ratio": 0.719}, "t": 225.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△14 22 24 米22 米34 53.0 11.8 15.0 15.0 X3", "conf": 0.9488, "diff_ratio": 0.719}, "t": 225.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "剩余可放置角色：5 28 30 24.0 24.0 0.8", "conf": 0.9883, "diff_ratio": 0.719}, "t": 225.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 28, "redeploy_cd_count": 6}, "t": 225.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8214, "diff_mad": 59.07}, "t": 232.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 63}, "t": 232.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8287, "diff_mad": 59.24}, "t": 233.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 53}, "t": 233.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8564, "diff_mad": 64.87}, "t": 234.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 54}, "t": 234.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8282, "diff_mad": 52.9}, "t": 235.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "3 PAUSE 暂停中-", "conf": 0.8752, "diff_ratio": 0.8282}, "t": 235.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 61, "redeploy_cd_count": 7}, "t": 235.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8576, "diff_mad": 61.71}, "t": 236.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 27}, "t": 236.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7831, "diff_mad": 55.8}, "t": 237.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 62}, "t": 237.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8684, "diff_mad": 69.57}, "t": 238.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 11, "enemy_total": 37, "enemy_remaining": 26, "enemy_progress": 0.2973, "dp_cost": 57, "deploy_limit": 3, "redeploy_cd_count": 8}, "t": 238.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8803, "diff_mad": 70.37}, "t": 239.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 58}, "t": 239.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8276, "diff_mad": 56.66}, "t": 240.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中--", "conf": 0.9657, "diff_ratio": 0.8276}, "t": 240.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 66, "deploy_limit": 4, "redeploy_cd_count": 9}, "t": 240.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6486, "diff_mad": 29.5}, "t": 241.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 79, "deploy_limit": 5, "redeploy_cd_count": 10}, "t": 241.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8597, "diff_mad": 70.76}, "t": 242.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 80}, "t": 242.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1549, "diff_mad": 11.06}, "t": 243.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 82, "redeploy_cd_count": 9}, "t": 243.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 85, "redeploy_cd_count": 7}, "t": 245.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEITV 12/37", "conf": 0.8699, "diff_ratio": 0.1375}, "t": 247.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△10 35 △14 222924号2224 *34 36 13.7 0.3 4.6 36.7 45.5 50.5", "conf": 0.9139, "diff_ratio": 0.1375}, "t": 247.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "92 剩余可放置角色：7 27 28 7.7 7.8", "conf": 0.9696, "diff_ratio": 0.1375}, "t": 247.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 92, "deploy_limit": 7}, "t": 247.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6973, "diff_mad": 30.98}, "t": 262.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "3 PAUSE 暂停中-", "conf": 0.9102, "diff_ratio": 0.6973}, "t": 262.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 59, "deploy_limit": 5}, "t": 262.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7276, "diff_mad": 32.42}, "t": 263.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "主命1610/18400 特性 拖回中心区域取消 AUSE 暂停中 手动触发40秒 攻击范围扩大，攻击间隔超大幅度缩短", "conf": 0.9546, "diff_ratio": 0.7276}, "t": 263.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 59}, "t": 263.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7638, "diff_mad": 36.65}, "t": 264.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "23 PAUSE 暂停中--", "conf": 0.9007, "diff_ratio": 0.7638}, "t": 264.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 37, "deploy_limit": 4}, "t": 264.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9417, "diff_mad": 63.73}, "t": 265.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 37}, "t": 265.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 46, "deploy_limit": 5}, "t": 267.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 48, "redeploy_cd_count": 5}, "t": 269.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.894, "diff_mad": 76.81}, "t": 271.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 天赋 1880/1880 PAUSE 暂停中- ，该屏障会在10秒内持续衰减 部署后获得可吸收相当于自己最大生命250%的屏障", "conf": 0.9761, "diff_ratio": 0.894}, "t": 271.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 50, "redeploy_cd_count": 4}, "t": 271.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8942, "diff_mad": 77.32}, "t": 272.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 40, "deploy_limit": 4}, "t": 272.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 43}, "t": 274.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 47}, "t": 276.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8623, "diff_mad": 65.97}, "t": 277.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 bilibii", "conf": 0.8653, "diff_ratio": 0.8623}, "t": 277.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEIY 12/37", "conf": 0.9245, "diff_ratio": 0.8623}, "t": 277.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "921 特性 1950/1950 手动触发 色攻击力600%的法术伤害并晕眩2秒 引爆所有配置的机械水，爆炸时对周围敌人造成鱼 被引爆的机械水会被回收", "conf": 0.9232, "diff_ratio": 0.8623}, "t": 277.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△14 22 4A24 米34 1.4 14.0 22.9", "conf": 0.8825, "diff_ratio": 0.8623}, "t": 277.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "48 剩余可放置角色：4 36 28 27.9", "conf": 0.9848, "diff_ratio": 0.8623}, "t": 277.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 48}, "t": 277.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8614, "diff_mad": 68.63}, "t": 290.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 59}, "t": 290.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8694, "diff_mad": 69.51}, "t": 292.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 60}, "t": 292.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8714, "diff_mad": 69.71}, "t": 293.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 46, "deploy_limit": 4}, "t": 293.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8615, "diff_mad": 67.18}, "t": 294.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 46}, "t": 294.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.4297, "diff_mad": 26.49}, "t": 295.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 46, "redeploy_cd_count": 3}, "t": 295.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.219, "diff_mad": 14.59}, "t": 296.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 47, "redeploy_cd_count": 4}, "t": 296.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8628, "diff_mad": 68.87}, "t": 297.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 43, "deploy_limit": 3, "redeploy_cd_count": 3}, "t": 297.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8895, "diff_mad": 76.75}, "t": 298.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 天赋 1950/1950 PAUSE 暂停中 手动触发 攻击力170%的法术伤害，并令击中目标晕眩3秒 立即获得12点费用；对周围所有敌人造成两次相当于", "conf": 0.9949, "diff_ratio": 0.8895}, "t": 298.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 36}, "t": 298.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.4863, "diff_mad": 25.48}, "t": 299.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 生命 天赋 1950/1950 PAUSE 暂停中 手动触发 攻击力170%的法术伤害，并令击中目标晕眩3秒 立即获得12点费用；对周围所有敌人造成两次相当于", "conf": 0.9935, "diff_ratio": 0.4863}, "t": 299.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 44}, "t": 299.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8816, "diff_mad": 74.65}, "t": 300.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 22}, "t": 300.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1476, "diff_mad": 10.05}, "t": 302.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 24}, "t": 302.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1625, "diff_mad": 11.75}, "t": 303.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 25, "deploy_limit": 2}, "t": 303.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9444, "diff_mad": 64.04}, "t": 304.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中--", "conf": 0.9325, "diff_ratio": 0.9444}, "t": 304.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 26}, "t": 304.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7516, "diff_mad": 39.67}, "t": 305.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Liibili", "conf": 0.88, "diff_ratio": 0.7516}, "t": 305.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEIN 12/37", "conf": 0.8427, "diff_ratio": 0.7516}, "t": 305.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "究 特性 天赋 PAUSE 停中 的物理伤害，并使命中目标晕眩3秒 部署后立即对周围所有敌人造成相当于攻击力250%", "conf": 0.9276, "diff_ratio": 0.7516}, "t": 305.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△10 24 24 冰34 3.9 4.5", "conf": 0.9291, "diff_ratio": 0.7516}, "t": 305.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "26 剩余可放置角色：2 36 28 3C 9.5", "conf": 0.9372, "diff_ratio": 0.7516}, "t": 305.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 26}, "t": 305.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8647, "diff_mad": 69.56}, "t": 317.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 39}, "t": 317.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8476, "diff_mad": 61.06}, "t": 318.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中--", "conf": 0.9741, "diff_ratio": 0.8476}, "t": 318.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 35, "deploy_limit": 3}, "t": 318.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.94, "diff_mad": 65.81}, "t": 320.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 48}, "t": 320.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1481, "diff_mad": 11.28}, "t": 321.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 49, "redeploy_cd_count": 1}, "t": 321.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.2415, "diff_mad": 14.03}, "t": 322.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 50}, "t": 322.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1417, "diff_mad": 10.66}, "t": 323.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 51}, "t": 323.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9447, "diff_mad": 65.3}, "t": 325.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE --暂停中--", "conf": 0.9251, "diff_ratio": 0.9447}, "t": 325.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 53}, "t": 325.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.948, "diff_mad": 64.91}, "t": 326.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 53, "deploy_limit": 4, "redeploy_cd_count": 0}, "t": 326.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1401, "diff_mad": 10.46}, "t": 327.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 54}, "t": 327.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1539, "diff_mad": 12.02}, "t": 328.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 55}, "t": 328.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1599, "diff_mad": 13.94}, "t": 330.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 57}, "t": 330.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1446, "diff_mad": 11.08}, "t": 331.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 58}, "t": 331.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8947, "diff_mad": 78.58}, "t": 332.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibili", "conf": 0.8975, "diff_ratio": 0.8947}, "t": 332.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEIN 12/37", "conf": 0.9051, "diff_ratio": 0.8947}, "t": 332.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "生命 特性 1072/1880 天赋 PAUSE 暂停中 手动触发30秒 68/120 攻击力+230%，生命上限+100%，攻击范围扩大 技能结束后阿米娅强制退出战场", "conf": 0.9922, "diff_ratio": 0.8947}, "t": 332.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "A10 △14924 24 *34", "conf": 0.828, "diff_ratio": 0.8947}, "t": 332.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "59 剩余可放置角色：4 28", "conf": 0.9985, "diff_ratio": 0.8947}, "t": 332.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 59}, "t": 332.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1467, "diff_mad": 11.29}, "t": 352.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 17}, "t": 352.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.2511, "diff_mad": 15.37}, "t": 353.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 18}, "t": 353.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9065, "diff_mad": 66.16}, "t": 354.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE -暂停中--", "conf": 0.8683, "diff_ratio": 0.9065}, "t": 354.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 18}, "t": 354.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8931, "diff_mad": 66.31}, "t": 355.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 19}, "t": 355.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8528, "diff_mad": 67.55}, "t": 356.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 19}, "t": 356.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8603, "diff_mad": 67.98}, "t": 357.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 20}, "t": 357.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9454, "diff_mad": 64.26}, "t": 358.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中--", "conf": 0.916, "diff_ratio": 0.9454}, "t": 358.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 10, "deploy_limit": 2}, "t": 358.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8921, "diff_mad": 79.22}, "t": 359.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 11}, "t": 359.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8887, "diff_mad": 74.77}, "t": 360.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 11}, "t": 360.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1521, "diff_mad": 11.63}, "t": 361.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 12}, "t": 361.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1662, "diff_mad": 11.47}, "t": 363.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 14}, "t": 363.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9043, "diff_mad": 65.57}, "t": 365.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE -暂停中", "conf": 0.9517, "diff_ratio": 0.9043}, "t": 365.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 5}, "t": 365.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7133, "diff_mad": 33.81}, "t": 366.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEIT 12/37", "conf": 0.9307, "diff_ratio": 0.7133}, "t": 366.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "1072/1880 生命 特性 PAUSE --暂停中 自动回复手动触发30秒 攻击力+230%，生命上限+100%，攻击范围折 技能结束后阿米娅强制退出战场", "conf": 0.969, "diff_ratio": 0.7133}, "t": 366.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△14 N13 入24224 37.7", "conf": 0.8809, "diff_ratio": 0.7133}, "t": 366.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "5 剩余可放置角色：2 兆34 36", "conf": 0.912, "diff_ratio": 0.7133}, "t": 366.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 5}, "t": 366.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.2063, "diff_mad": 11.33}, "t": 380.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 27}, "t": 380.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1702, "diff_mad": 12.71}, "t": 381.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 28}, "t": 381.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1585, "diff_mad": 12.43}, "t": 382.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 33, "redeploy_cd_count": 2}, "t": 382.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.2408, "diff_mad": 13.48}, "t": 383.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 34}, "t": 383.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1689, "diff_mad": 11.6}, "t": 384.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 35}, "t": 384.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8693, "diff_mad": 68.6}, "t": 385.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 36, "deploy_limit": 12}, "t": 385.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7898, "diff_mad": 42.44}, "t": 386.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 24}, "t": 386.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7555, "diff_mad": 44.88}, "t": 387.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中-", "conf": 0.9625, "diff_ratio": 0.7555}, "t": 387.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 23, "deploy_limit": 2}, "t": 387.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7733, "diff_mad": 42.69}, "t": 388.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 天赋 1950/1950 PAUSE 质停中 手动触发 4/40 攻击力170%的法术伤害，并令击中目标晕眩3秒 立即获得12点费用；对周围所有敌人造成两次相当于", "conf": 0.9765, "diff_ratio": 0.7733}, "t": 388.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 23}, "t": 388.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8763, "diff_mad": 72.43}, "t": 389.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 35, "deploy_limit": 3, "redeploy_cd_count": 3}, "t": 389.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8916, "diff_mad": 76.35}, "t": 391.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "生命 特性 1072/1880 天赋 PAUSE 暂停中 手动触发30秒 117/120 攻击力+230%，生命上限+100%，攻击范围扩大 技能结束后阿米娅强制退出战场", "conf": 0.9768, "diff_ratio": 0.8916}, "t": 391.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 37}, "t": 391.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8925, "diff_mad": 77.0}, "t": 392.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 37}, "t": 392.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1459, "diff_mad": 10.1}, "t": 394.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 39}, "t": 394.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.942, "diff_mad": 63.48}, "t": 395.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibili", "conf": 0.8563, "diff_ratio": 0.942}, "t": 395.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEIV 12/37", "conf": 0.9104, "diff_ratio": 0.942}, "t": 395.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中-", "conf": 0.9351, "diff_ratio": 0.942}, "t": 395.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "A10 △14 N13 422 9242 4.4 13.6 17.5 47.7", "conf": 0.8512, "diff_ratio": 0.942}, "t": 395.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "40 剩余可放置角色：3 冰34 36", "conf": 0.8921, "diff_ratio": 0.942}, "t": 395.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 40, "redeploy_cd_count": 4}, "t": 395.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 43, "redeploy_cd_count": 3}, "t": 412.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 44}, "t": 414.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6792, "diff_mad": 41.05}, "t": 416.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 Z生部 天赋 1673/1673 PAUSE 暂停中 自动触发15秒 攻击变为5连射，攻击间隔一定程度缩短，攻击力提", "conf": 0.9692, "diff_ratio": 0.6792}, "t": 416.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 44}, "t": 416.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6985, "diff_mad": 37.37}, "t": 418.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "3150/3150 特性 生命 天赋 PAUSE --暂停中-· 手动触发30秒 0/80 附近所有友军每秒回复相当于塞雷娅攻击力35%的生 附近所有敌军受到的法术伤害+55%，移动速度-60", "conf": 0.9565, "diff_ratio": 0.6985}, "t": 418.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 44}, "t": 418.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6717, "diff_mad": 37.51}, "t": 419.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 天赋 1610/1610 PAUSE 暂停中- 手动触发40秒 0/100 攻击范围扩大，攻击间隔超大幅度维", "conf": 0.9698, "diff_ratio": 0.6717}, "t": 419.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 59, "deploy_limit": 5, "redeploy_cd_count": 4}, "t": 419.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7608, "diff_mad": 40.53}, "t": 420.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 Z生命 天赋 1673/1673 PAUSE -暂停中 自动触发15秒 攻击变为5连射，攻击间隔一定程度缩短，攻击力提", "conf": 0.9563, "diff_ratio": 0.7608}, "t": 420.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 70, "redeploy_cd_count": 5}, "t": 420.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1751, "diff_mad": 10.71}, "t": 421.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 生命 天赋 1673/1673 PAUSE -暂停中 自动触发15秒 攻击变为5连射，攻击间隔一定程度缩短，攻击力提", "conf": 0.9857, "diff_ratio": 0.1751}, "t": 421.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 70}, "t": 421.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7092, "diff_mad": 32.95}, "t": 422.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE -暂停中-", "conf": 0.905, "diff_ratio": 0.7092}, "t": 422.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 46}, "t": 422.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8614, "diff_mad": 67.48}, "t": 423.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 46}, "t": 423.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 47}, "t": 425.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.742, "diff_mad": 56.14}, "t": 426.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibili", "conf": 0.8919, "diff_ratio": 0.742}, "t": 426.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEIY 12/37", "conf": 0.9083, "diff_ratio": 0.742}, "t": 426.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "1072/1880 生命 特性 PAUSE ---暂停中 自动回复手动触发30秒 攻击力+230%，生命上限+100%，攻击范围 技能结束后阿米娅强制退出战场", "conf": 0.9748, "diff_ratio": 0.742}, "t": 426.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "A10 △14 N13 /22 米30 24 8.3 12.1 42.3 52.3", "conf": 0.8931, "diff_ratio": 0.742}, "t": 426.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "48 剩余可放置角色：5 米34 36 57.2", "conf": 0.9236, "diff_ratio": 0.742}, "t": 426.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 48}, "t": 426.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9052, "diff_mad": 75.65}, "t": 441.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 23}, "t": 441.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9425, "diff_mad": 60.6}, "t": 443.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中-", "conf": 0.9224, "diff_ratio": 0.9425}, "t": 443.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 28}, "t": 443.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9607, "diff_mad": 62.23}, "t": 444.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 30}, "t": 444.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 36}, "t": 446.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 42, "redeploy_cd_count": 5}, "t": 448.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8792, "diff_mad": 75.26}, "t": 449.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 44}, "t": 449.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 45}, "t": 451.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8781, "diff_mad": 72.74}, "t": 453.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 47}, "t": 453.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7585, "diff_mad": 53.21}, "t": 454.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 50, "redeploy_cd_count": 4}, "t": 454.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9595, "diff_mad": 62.73}, "t": 455.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中-", "conf": 0.9367, "diff_ratio": 0.9595}, "t": 455.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 24}, "t": 455.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9607, "diff_mad": 62.47}, "t": 456.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibii", "conf": 0.8752, "diff_ratio": 0.9607}, "t": 456.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEITY 12/37", "conf": 0.913, "diff_ratio": 0.9607}, "t": 456.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "A14-IN13 22 24 米30 29.8 49.6 39.7", "conf": 0.9282, "diff_ratio": 0.9607}, "t": 456.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "54 剩余可放置角色：4 36 44.7", "conf": 0.9707, "diff_ratio": 0.9607}, "t": 456.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 54}, "t": 456.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 67, "deploy_limit": 3}, "t": 466.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 73}, "t": 468.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 79}, "t": 470.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 86, "redeploy_cd_count": 5}, "t": 472.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 92, "redeploy_cd_count": 4}, "t": 474.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 12, "enemy_total": 37, "enemy_remaining": 25, "enemy_progress": 0.3243, "dp_cost": 98}, "t": 476.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9501, "diff_mad": 63.52}, "t": 478.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中", "conf": 0.9932, "diff_ratio": 0.9501}, "t": 478.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "redeploy_cd_count": 5}, "t": 478.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9705, "diff_mad": 68.11}, "t": 479.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "dp_cost": 99, "deploy_limit": 4}, "t": 479.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1472, "diff_mad": 9.51}, "t": 480.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金", "conf": 0.9012, "diff_ratio": 0.1472}, "t": 480.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "EHERIM 13/37", "conf": 0.8095, "diff_ratio": 0.1472}, "t": 480.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△14 22 >24 米30 7.8 27.7 17.8", "conf": 0.8988, "diff_ratio": 0.1472}, "t": 480.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "99 MAX 剩余可放置角色：4 36 60.0 22.7", "conf": 0.9366, "diff_ratio": 0.1472}, "t": 480.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "dp_cost": 99}, "t": 480.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8791, "diff_mad": 70.65}, "t": 501.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "dp_cost": 27, "deploy_limit": 3, "redeploy_cd_count": 2}, "t": 501.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8793, "diff_mad": 71.09}, "t": 502.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "dp_cost": 11, "deploy_limit": 2}, "t": 502.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8448, "diff_mad": 61.56}, "t": 503.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "dp_cost": 16, "redeploy_cd_count": 1}, "t": 503.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8442, "diff_mad": 62.52}, "t": 504.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "dp_cost": 39, "redeploy_cd_count": 0}, "t": 504.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "dp_cost": 46, "redeploy_cd_count": 2}, "t": 506.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "dp_cost": 38, "deploy_limit": 1, "redeploy_cd_count": 0}, "t": 508.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8797, "diff_mad": 73.46}, "t": 510.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "dp_cost": 52, "deploy_limit": 2}, "t": 510.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7209, "diff_mad": 44.23}, "t": 511.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "dp_cost": 66, "redeploy_cd_count": 1}, "t": 511.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8646, "diff_mad": 63.3}, "t": 512.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "dp_cost": 71, "deploy_limit": 1}, "t": 512.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "dp_cost": 88, "redeploy_cd_count": 0}, "t": 514.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8895, "diff_mad": 76.44}, "t": 516.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金bill", "conf": 0.581, "diff_ratio": 0.8895}, "t": 516.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEIT 13/37", "conf": 0.9062, "diff_ratio": 0.8895}, "t": 516.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "X 特性 天赋 1950/1950 手动触发 READY 攻击力170%的法术伤害，并令击中目标晕眩3秒 立即获得L2点费用；对周围所有敌人造成两次相当于", "conf": 0.9245, "diff_ratio": 0.8895}, "t": 516.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "A10 △14 3.9", "conf": 0.7847, "diff_ratio": 0.8895}, "t": 516.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "60 剩余可放置角色：1 入24 24", "conf": 0.9288, "diff_ratio": 0.8895}, "t": 516.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 13, "enemy_total": 37, "enemy_remaining": 24, "enemy_progress": 0.3514, "dp_cost": 60, "redeploy_cd_count": 1}, "t": 516.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8451, "diff_mad": 61.29}, "t": 553.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 16, "enemy_total": 37, "enemy_remaining": 21, "enemy_progress": 0.4324, "dp_cost": 75}, "t": 553.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8917, "diff_mad": 72.43}, "t": 554.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 16, "enemy_total": 37, "enemy_remaining": 21, "enemy_progress": 0.4324, "dp_cost": 75}, "t": 554.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 17, "enemy_total": 37, "enemy_remaining": 20, "enemy_progress": 0.4595, "dp_cost": 77}, "t": 556.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 18, "enemy_total": 37, "enemy_remaining": 19, "enemy_progress": 0.4865, "dp_cost": 79}, "t": 558.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1637, "diff_mad": 10.57}, "t": 559.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 20, "enemy_total": 37, "enemy_remaining": 17, "enemy_progress": 0.5405, "dp_cost": 80}, "t": 559.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1682, "diff_mad": 12.27}, "t": 560.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 20, "enemy_total": 37, "enemy_remaining": 17, "enemy_progress": 0.5405, "dp_cost": 81}, "t": 560.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 20, "enemy_total": 37, "enemy_remaining": 17, "enemy_progress": 0.5405, "dp_cost": 83}, "t": 562.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8553, "diff_mad": 61.51}, "t": 563.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 20, "enemy_total": 37, "enemy_remaining": 17, "enemy_progress": 0.5405, "dp_cost": 84}, "t": 563.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8406, "diff_mad": 59.0}, "t": 564.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "3 PAUSE 暂停中", "conf": 0.9347, "diff_ratio": 0.8406}, "t": 564.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 20, "enemy_total": 37, "enemy_remaining": 17, "enemy_progress": 0.5405, "dp_cost": 70}, "t": 564.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9725, "diff_mad": 65.5}, "t": 567.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 20, "enemy_total": 37, "enemy_remaining": 17, "enemy_progress": 0.5405, "dp_cost": 71}, "t": 567.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.971, "diff_mad": 65.24}, "t": 568.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金bilbi", "conf": 0.679, "diff_ratio": 0.971}, "t": 568.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEITY 21/37", "conf": 0.8888, "diff_ratio": 0.971}, "t": 568.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "S3 PAUSE 暂停中", "conf": 0.8532, "diff_ratio": 0.971}, "t": 568.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "72 剩余可放置角色：0 22 入24 32 6.2", "conf": 0.9436, "diff_ratio": 0.971}, "t": 568.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 21, "enemy_total": 37, "enemy_remaining": 16, "enemy_progress": 0.5676, "dp_cost": 72, "deploy_limit": 0}, "t": 568.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 21, "enemy_total": 37, "enemy_remaining": 16, "enemy_progress": 0.5676, "dp_cost": 85}, "t": 577.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8866, "diff_mad": 72.14}, "t": 578.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 21, "enemy_total": 37, "enemy_remaining": 16, "enemy_progress": 0.5676, "dp_cost": 85}, "t": 578.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8878, "diff_mad": 72.03}, "t": 579.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 21, "enemy_total": 37, "enemy_remaining": 16, "enemy_progress": 0.5676, "dp_cost": 85}, "t": 579.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8842, "diff_mad": 73.79}, "t": 581.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "2560/2560 特性 生命 天赋 PAUSETG -暂停中-- 手动触发30秒 READY 攻击至多6个目标（视为近距离攻击） 防御力-70%，攻击力+200%，攻击范围扩大，同时", "conf": 0.9613, "diff_ratio": 0.8842}, "t": 581.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 21, "enemy_total": 37, "enemy_remaining": 16, "enemy_progress": 0.5676, "dp_cost": 86}, "t": 581.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8811, "diff_mad": 74.06}, "t": 582.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 21, "enemy_total": 37, "enemy_remaining": 16, "enemy_progress": 0.5676, "dp_cost": 87}, "t": 582.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 21, "enemy_total": 37, "enemy_remaining": 16, "enemy_progress": 0.5676, "dp_cost": 89}, "t": 584.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 21, "enemy_total": 37, "enemy_remaining": 16, "enemy_progress": 0.5676, "dp_cost": 91}, "t": 586.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9692, "diff_mad": 66.76}, "t": 587.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "3 PAUSE 暂停中", "conf": 0.9523, "diff_ratio": 0.9692}, "t": 587.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 22, "enemy_total": 37, "enemy_remaining": 15, "enemy_progress": 0.5946, "dp_cost": 91}, "t": 587.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9718, "diff_mad": 67.44}, "t": 588.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 22, "enemy_total": 37, "enemy_remaining": 15, "enemy_progress": 0.5946, "dp_cost": 92}, "t": 588.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9677, "diff_mad": 67.19}, "t": 589.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中", "conf": 0.9906, "diff_ratio": 0.9677}, "t": 589.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 22, "enemy_total": 37, "enemy_remaining": 15, "enemy_progress": 0.5946, "dp_cost": 93}, "t": 589.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9653, "diff_mad": 66.89}, "t": 591.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibii", "conf": 0.865, "diff_ratio": 0.9653}, "t": 591.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEITY 24/37", "conf": 0.8622, "diff_ratio": 0.9653}, "t": 591.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△14 0.9", "conf": 0.9274, "diff_ratio": 0.9653}, "t": 591.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "93 剩余可放置角色：1 IN182224", "conf": 0.8966, "diff_ratio": 0.9653}, "t": 591.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 24, "enemy_total": 37, "enemy_remaining": 13, "enemy_progress": 0.6486, "dp_cost": 93, "redeploy_cd_count": 0}, "t": 591.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 25, "enemy_total": 37, "enemy_remaining": 12, "enemy_progress": 0.6757, "dp_cost": 95}, "t": 593.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8851, "diff_mad": 71.82}, "t": 594.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibili", "conf": 0.8678, "diff_ratio": 0.8851}, "t": 594.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 天赋 3768/3768 手动触发30秒 防御力降至0，攻击力+100%，天赋无视防御的概率", "conf": 0.9982, "diff_ratio": 0.8851}, "t": 594.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△14 N18", "conf": 0.805, "diff_ratio": 0.8851}, "t": 594.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "C 96 剩余可放置角色：1 22 24 32", "conf": 0.9499, "diff_ratio": 0.8851}, "t": 594.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 25, "enemy_total": 37, "enemy_remaining": 12, "enemy_progress": 0.6757, "dp_cost": 96}, "t": 594.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.835, "diff_mad": 65.52}, "t": 614.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 26, "enemy_total": 37, "enemy_remaining": 11, "enemy_progress": 0.7027}, "t": 614.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8875, "diff_mad": 75.36}, "t": 616.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 26, "enemy_total": 37, "enemy_remaining": 11, "enemy_progress": 0.7027}, "t": 616.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1858, "diff_mad": 15.35}, "t": 617.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 26, "enemy_total": 37, "enemy_remaining": 11, "enemy_progress": 0.7027}, "t": 617.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1907, "diff_mad": 13.68}, "t": 618.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 26, "enemy_total": 37, "enemy_remaining": 11, "enemy_progress": 0.7027}, "t": 618.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1661, "diff_mad": 10.96}, "t": 619.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 26, "enemy_total": 37, "enemy_remaining": 11, "enemy_progress": 0.7027, "deploy_limit": 18}, "t": 619.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.1567, "diff_mad": 12.47}, "t": 620.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 26, "enemy_total": 37, "enemy_remaining": 11, "enemy_progress": 0.7027}, "t": 620.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8856, "diff_mad": 74.74}, "t": 622.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 26, "enemy_total": 37, "enemy_remaining": 11, "enemy_progress": 0.7027}, "t": 622.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 26, "enemy_total": 37, "enemy_remaining": 11, "enemy_progress": 0.7027}, "t": 624.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7945, "diff_mad": 62.45}, "t": 626.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 天赋 1950/1950 PAUSE -暂停中 手动触发 6/40 攻击力170%的法术伤害，并令击中目标晕眩3秒 立即获得12点费用；对周围所有敌人造成两次相当于", "conf": 0.9835, "diff_ratio": 0.7945}, "t": 626.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 27, "enemy_total": 37, "enemy_remaining": 10, "enemy_progress": 0.7297}, "t": 626.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7344, "diff_mad": 41.28}, "t": 627.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中", "conf": 0.9807, "diff_ratio": 0.7344}, "t": 627.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 27, "enemy_total": 37, "enemy_remaining": 10, "enemy_progress": 0.7297, "deploy_limit": 1, "redeploy_cd_count": 1}, "t": 627.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7367, "diff_mad": 37.45}, "t": 629.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Liibili", "conf": 0.8872, "diff_ratio": 0.7367}, "t": 629.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEITY 27/37", "conf": 0.8912, "diff_ratio": 0.7367}, "t": 629.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 生命 天赋 3768/3768 PAUSE 暂停中 手动触发30秒 防御力降至0，攻击力+100%，天赋无视防御的概率", "conf": 0.9954, "diff_ratio": 0.7367}, "t": 629.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "14 N18", "conf": 0.9151, "diff_ratio": 0.7367}, "t": 629.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "剩余可放置角色：1 22 242 32 52.6", "conf": 0.9534, "diff_ratio": 0.7367}, "t": 629.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 27, "enemy_total": 37, "enemy_remaining": 10, "enemy_progress": 0.7297}, "t": 629.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8239, "diff_mad": 64.76}, "t": 676.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 29, "enemy_total": 37, "enemy_remaining": 8, "enemy_progress": 0.7838, "dp_cost": 18}, "t": 676.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 30, "enemy_total": 37, "enemy_remaining": 7, "enemy_progress": 0.8108, "dp_cost": 18}, "t": 678.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 30, "enemy_total": 37, "enemy_remaining": 7, "enemy_progress": 0.8108, "dp_cost": 22}, "t": 680.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 31, "enemy_total": 37, "enemy_remaining": 6, "enemy_progress": 0.8378}, "t": 682.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 31, "enemy_total": 37, "enemy_remaining": 6, "enemy_progress": 0.8378, "dp_cost": 22}, "t": 684.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8797, "diff_mad": 74.69}, "t": 685.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中", "conf": 0.9917, "diff_ratio": 0.8797}, "t": 685.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 31, "enemy_total": 37, "enemy_remaining": 6, "enemy_progress": 0.8378, "dp_cost": 22}, "t": 685.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8559, "diff_mad": 64.81}, "t": 686.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 31, "enemy_total": 37, "enemy_remaining": 6, "enemy_progress": 0.8378, "dp_cost": 22}, "t": 686.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 31, "enemy_total": 37, "enemy_remaining": 6, "enemy_progress": 0.8378, "dp_cost": 22, "redeploy_cd_count": 1}, "t": 688.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8532, "diff_mad": 64.77}, "t": 690.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中", "conf": 0.9947, "diff_ratio": 0.8532}, "t": 690.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 31, "enemy_total": 37, "enemy_remaining": 6, "enemy_progress": 0.8378, "dp_cost": 22, "deploy_limit": 1, "redeploy_cd_count": 3}, "t": 690.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8029, "diff_mad": 46.51}, "t": 691.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibili", "conf": 0.9274, "diff_ratio": 0.8029}, "t": 691.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEIV 31/37", "conf": 0.8983, "diff_ratio": 0.8029}, "t": 691.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "究 特性 生命 天赋 1880/1880 PAUSE --暂停中心 手动触发30秒 READY 攻击力+230%，生命上限+100%，攻击范围扩大 技能结束后阿米娅强制退出战场", "conf": 0.9082, "diff_ratio": 0.8029}, "t": 691.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△10 △14 N18 1.1", "conf": 0.8701, "diff_ratio": 0.8029}, "t": 691.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "剩余可放置角色：1 722 >24 33.1 61.9", "conf": 0.9067, "diff_ratio": 0.8029}, "t": 691.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 31, "enemy_total": 37, "enemy_remaining": 6, "enemy_progress": 0.8378}, "t": 691.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 32, "enemy_total": 37, "enemy_remaining": 5, "enemy_progress": 0.8649, "dp_cost": 22}, "t": 702.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 32, "enemy_total": 37, "enemy_remaining": 5, "enemy_progress": 0.8649, "dp_cost": 24}, "t": 704.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 32, "enemy_total": 37, "enemy_remaining": 5, "enemy_progress": 0.8649, "dp_cost": 22}, "t": 706.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6558, "diff_mad": 41.11}, "t": 708.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 天赋 1950/1950 PAUSE 暂停中 手动触发 攻击力170%的法术伤害，并令击中目标晕眩3秒 立即获得12点费用；对周围所有敌人造成两次相当于", "conf": 0.9957, "diff_ratio": 0.6558}, "t": 708.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 32, "enemy_total": 37, "enemy_remaining": 5, "enemy_progress": 0.8649, "dp_cost": 22}, "t": 708.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7452, "diff_mad": 40.26}, "t": 709.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中-", "conf": 0.9559, "diff_ratio": 0.7452}, "t": 709.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 32, "enemy_total": 37, "enemy_remaining": 5, "enemy_progress": 0.8649}, "t": 709.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8553, "diff_mad": 65.99}, "t": 710.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 32, "enemy_total": 37, "enemy_remaining": 5, "enemy_progress": 0.8649, "dp_cost": 22}, "t": 710.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8586, "diff_mad": 66.11}, "t": 712.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中", "conf": 0.9925, "diff_ratio": 0.8586}, "t": 712.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 33, "enemy_total": 37, "enemy_remaining": 4, "enemy_progress": 0.8919, "dp_cost": 22, "deploy_limit": 2, "redeploy_cd_count": 3}, "t": 712.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8458, "diff_mad": 61.17}, "t": 713.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 33, "enemy_total": 37, "enemy_remaining": 4, "enemy_progress": 0.8919, "dp_cost": 22}, "t": 713.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.4191, "diff_mad": 26.13}, "t": 715.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 33, "enemy_total": 37, "enemy_remaining": 4, "enemy_progress": 0.8919, "dp_cost": 22}, "t": 715.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.7959, "diff_mad": 54.14}, "t": 717.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Liibil", "conf": 0.8881, "diff_ratio": 0.7959}, "t": 717.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEITY 33/37", "conf": 0.88, "diff_ratio": 0.7959}, "t": 717.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 生命 天赋 2560/2560 PAUSE 暂停中 手动触发30秒 攻击至多6个目标（视为近距离攻击） 防御力-70%，攻击力+200%，攻击范围扩大，同时", "conf": 0.9965, "diff_ratio": 0.7959}, "t": 717.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△14 18 722 28.8", "conf": 0.9164, "diff_ratio": 0.7959}, "t": 717.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "剩余可放置角色：3 A24 36 57.6 58.0 57.3", "conf": 0.95, "diff_ratio": 0.7959}, "t": 717.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 33, "enemy_total": 37, "enemy_remaining": 4, "enemy_progress": 0.8919, "dp_cost": 36, "deploy_limit": 3, "redeploy_cd_count": 4}, "t": 717.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6392, "diff_mad": 42.65}, "t": 718.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 33, "enemy_total": 37, "enemy_remaining": 4, "enemy_progress": 0.8919, "dp_cost": 36}, "t": 718.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 33, "enemy_total": 37, "enemy_remaining": 4, "enemy_progress": 0.8919, "dp_cost": 36, "deploy_limit": 4, "redeploy_cd_count": 5}, "t": 720.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8865, "diff_mad": 72.0}, "t": 722.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 33, "enemy_total": 37, "enemy_remaining": 4, "enemy_progress": 0.8919, "dp_cost": 36}, "t": 722.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8874, "diff_mad": 72.7}, "t": 723.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 33, "enemy_total": 37, "enemy_remaining": 4, "enemy_progress": 0.8919, "dp_cost": 36}, "t": 723.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8824, "diff_mad": 71.89}, "t": 725.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 33, "enemy_total": 37, "enemy_remaining": 4, "enemy_progress": 0.8919, "dp_cost": 36}, "t": 725.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8831, "diff_mad": 71.85}, "t": 726.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 33, "enemy_total": 37, "enemy_remaining": 4, "enemy_progress": 0.8919, "dp_cost": 36}, "t": 726.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8764, "diff_mad": 71.0}, "t": 728.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 33, "enemy_total": 37, "enemy_remaining": 4, "enemy_progress": 0.8919, "dp_cost": 36}, "t": 728.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8809, "diff_mad": 71.28}, "t": 730.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibili", "conf": 0.9069, "diff_ratio": 0.8809}, "t": 730.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEITY 34/37", "conf": 0.8721, "diff_ratio": 0.8809}, "t": 730.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "10 特性 生命 天赋 2560/2560 手动触发?30秒 攻击至多6个目标（视为近距离攻击） 防御力-70%，攻击力+200%，攻击范围扩大，同时", "conf": 0.9683, "diff_ratio": 0.8809}, "t": 730.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "C10 △10 △14TM18 422 24 22.4 51.2", "conf": 0.8957, "diff_ratio": 0.8809}, "t": 730.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "剩余可放置角色：4 米34 36 46.9 51.6 51.0", "conf": 0.9508, "diff_ratio": 0.8809}, "t": 730.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36}, "t": 730.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36}, "t": 732.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.2812, "diff_mad": 20.83}, "t": 734.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36}, "t": 734.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6746, "diff_mad": 42.99}, "t": 735.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 生命 天赋 1505/1505 PAUSE 暂停中 的物理伤害，并使命中目标晕眩3秒 部署后立即对周围所有敌人造成相当于攻击力250%", "conf": 0.9958, "diff_ratio": 0.6746}, "t": 735.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36}, "t": 735.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.3708, "diff_mad": 18.54}, "t": 736.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 生命 天赋 1268/1268 PAUSE 暂停中 手动触发 成相当于梅尔攻击力600%的法术伤害，并使所有命 立即引爆所有配置的机械水，爆炸时对周围敌人造", "conf": 0.9962, "diff_ratio": 0.3708}, "t": 736.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36}, "t": 736.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.2592, "diff_mad": 16.2}, "t": 737.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 Z生额 天赋 1673/1673 PAUSE 暂停中 自动触发15秒 攻击变为5连射，攻击间隔一定程度缩短，攻击力提", "conf": 0.965, "diff_ratio": 0.2592}, "t": 737.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36, "deploy_limit": 3}, "t": 737.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6775, "diff_mad": 42.11}, "t": 738.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36}, "t": 738.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8418, "diff_mad": 54.95}, "t": 740.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 生命 天赋 1505/1505 PAUSE 暂停中 的物理伤害，并使命中目标晕眩3秒 部署后立即对周围所有敌人造成相当于攻击力250%", "conf": 0.9973, "diff_ratio": 0.8418}, "t": 740.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36}, "t": 740.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.5076, "diff_mad": 28.12}, "t": 741.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 34}, "t": 741.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8071, "diff_mad": 45.86}, "t": 742.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 69, "deploy_limit": 2}, "t": 742.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8422, "diff_mad": 66.91}, "t": 743.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 69}, "t": 743.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.6635, "diff_mad": 53.93}, "t": 744.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 84, "deploy_limit": 3, "redeploy_cd_count": 6}, "t": 744.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8778, "diff_mad": 67.49}, "t": 745.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 84}, "t": 745.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8762, "diff_mad": 67.58}, "t": 746.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 85}, "t": 746.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8469, "diff_mad": 64.03}, "t": 747.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibili", "conf": 0.9017, "diff_ratio": 0.8469}, "t": 747.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中", "conf": 0.9957, "diff_ratio": 0.8469}, "t": 747.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "$2 22 >24 米30 兆34 18.9 47.7 51.7 43.4 X6", "conf": 0.8822, "diff_ratio": 0.8469}, "t": 747.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "剩余可放置角色：4 136 36 48.1 62.0 47.5", "conf": 0.9613, "diff_ratio": 0.8469}, "t": 747.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "deploy_limit": 4, "redeploy_cd_count": 7}, "t": 747.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9043, "diff_mad": 81.92}, "t": 757.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 97}, "t": 757.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8679, "diff_mad": 76.76}, "t": 758.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE --暂停中--", "conf": 0.8871, "diff_ratio": 0.8679}, "t": 758.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "deploy_limit": 4, "redeploy_cd_count": 9}, "t": 758.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8429, "diff_mad": 61.14}, "t": 759.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189}, "t": 759.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8687, "diff_mad": 63.19}, "t": 761.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 99}, "t": 761.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8442, "diff_mad": 62.73}, "t": 762.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中", "conf": 0.9765, "diff_ratio": 0.8442}, "t": 762.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189}, "t": 762.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.868, "diff_mad": 70.49}, "t": 763.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 99}, "t": 763.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 99, "redeploy_cd_count": 8}, "t": 765.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 99}, "t": 767.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 99}, "t": 769.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金鸟 Lilibii", "conf": 0.7272, "diff_ratio": 0.0624}, "t": 771.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_right", "text": "2X", "conf": 0.9112, "diff_ratio": 0.0624}, "t": 771.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△14 22 >24 兆30 米34 3.4 4.7 33.5 37.4 29.1 X5", "conf": 0.9052, "diff_ratio": 0.0624}, "t": 771.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "99 MAX 剩余可放置角色：4 36 Gh 36 33.9 47.8 33.2", "conf": 0.9251, "diff_ratio": 0.0624}, "t": 771.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 99}, "t": 771.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8527, "diff_mad": 75.07}, "t": 785.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 72}, "t": 785.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8297, "diff_mad": 68.8}, "t": 786.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "X 特性 生命 天赋 1743/1743 PAUSE -暂停中 自动回复手动触发15秒 20/80 攻击力+130%，攻击范围增大，攻击间隔大幅底嵋 短，攻击变为随机对攻击范围内至多个敌人发射熔", "conf": 0.9406, "diff_ratio": 0.8297}, "t": 786.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 63}, "t": 786.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.894, "diff_mad": 76.11}, "t": 787.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36, "deploy_limit": 2, "redeploy_cd_count": 8}, "t": 787.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36}, "t": 789.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36}, "t": 791.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36, "deploy_limit": 3, "redeploy_cd_count": 7}, "t": 793.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36}, "t": 795.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8997, "diff_mad": 77.41}, "t": 796.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36}, "t": 796.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8973, "diff_mad": 76.24}, "t": 797.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36, "redeploy_cd_count": 8}, "t": 797.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8841, "diff_mad": 69.87}, "t": 798.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 36, "deploy_limit": 4}, "t": 798.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8218, "diff_mad": 69.35}, "t": 800.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibit", "conf": 0.868, "diff_ratio": 0.8218}, "t": 800.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEIN 34/37 m", "conf": 0.7973, "diff_ratio": 0.8218}, "t": 800.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "特性 天赋 1268/1268 手动触发 READY 成相当于梅尔攻击力600%的法术伤害，并使所有命 立即引爆所有配置的机械水，爆炸时对周围敌人造", "conf": 0.9952, "diff_ratio": 0.8218}, "t": 800.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "被引爆的机械水会被回收 $3 5 △14 22 >24 米30 米34 36 12.4 16.7 20.6 12.3 17.1 X4", "conf": 0.8929, "diff_ratio": 0.8218}, "t": 800.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "2 剩余可放置角色：4 36 38 31.0 51.3 16.4", "conf": 0.9558, "diff_ratio": 0.8218}, "t": 800.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 34, "enemy_total": 37, "enemy_remaining": 3, "enemy_progress": 0.9189, "dp_cost": 2}, "t": 800.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.743, "diff_mad": 36.95}, "t": 811.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "1520/1520 特性 生命 天赋 PAUSE ---暂停中-- 手动触发 自身和攻击范围内随机一名我方单位获得以下状态： 攻击力+90%，每秒流失3%最大生命值，持续15秒", "conf": 0.9763, "diff_ratio": 0.743}, "t": 811.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 36, "deploy_limit": 5, "redeploy_cd_count": 10}, "t": 811.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8277, "diff_mad": 57.31}, "t": 812.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 36}, "t": 812.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8518, "diff_mad": 64.15}, "t": 813.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中--", "conf": 0.9488, "diff_ratio": 0.8518}, "t": 813.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 76, "deploy_limit": 4}, "t": 813.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9498, "diff_mad": 63.93}, "t": 814.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 76}, "t": 814.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 78}, "t": 816.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 80}, "t": 818.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 82, "redeploy_cd_count": 8}, "t": 820.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 84, "redeploy_cd_count": 7}, "t": 822.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8861, "diff_mad": 71.92}, "t": 823.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 85, "redeploy_cd_count": 6}, "t": 823.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 85, "redeploy_cd_count": 7}, "t": 825.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8895, "diff_mad": 71.76}, "t": 826.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金 Lilibii", "conf": 0.8295, "diff_ratio": 0.8895}, "t": 826.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_right", "text": "1X", "conf": 0.8792, "diff_ratio": 0.8895}, "t": 826.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△10 △14 24 米30 米34 36 3.7 1.4 5.3 1.8 X4", "conf": 0.901, "diff_ratio": 0.8895}, "t": 826.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "86 剩余可放置角色：4 36 38 15.7 36.0 1.1", "conf": 0.9805, "diff_ratio": 0.8895}, "t": 826.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 86}, "t": 826.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8918, "diff_mad": 69.55}, "t": 841.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 43, "deploy_limit": 2}, "t": 841.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 44}, "t": 843.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 47, "redeploy_cd_count": 2}, "t": 845.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 48}, "t": 847.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 61, "deploy_limit": 3}, "t": 849.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 63}, "t": 851.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8678, "diff_mad": 67.96}, "t": 852.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 64}, "t": 852.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.83, "diff_mad": 60.58}, "t": 853.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE 暂停中", "conf": 0.9907, "diff_ratio": 0.83}, "t": 853.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 54, "deploy_limit": 2}, "t": 853.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9501, "diff_mad": 64.36}, "t": 854.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 35, "enemy_total": 37, "enemy_remaining": 2, "enemy_progress": 0.9459, "dp_cost": 55}, "t": 854.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.9454, "diff_mad": 64.48}, "t": 856.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金bilili", "conf": 0.7684, "diff_ratio": 0.9454}, "t": 856.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEIV 36/37", "conf": 0.8936, "diff_ratio": 0.9454}, "t": 856.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "PAUSE ---暂停中--", "conf": 0.9411, "diff_ratio": 0.9454}, "t": 856.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△14 A22 46.8 53.0", "conf": 0.9015, "diff_ratio": 0.9454}, "t": 856.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "72 剩余可放置角色：4 36238 15.5", "conf": 0.9474, "diff_ratio": 0.9454}, "t": 856.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 36, "enemy_total": 37, "enemy_remaining": 1, "enemy_progress": 0.973, "dp_cost": 72, "deploy_limit": 4, "redeploy_cd_count": 3}, "t": 856.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 36, "enemy_total": 37, "enemy_remaining": 1, "enemy_progress": 0.973, "dp_cost": 50, "deploy_limit": 5, "redeploy_cd_count": 5}, "t": 872.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 36, "enemy_total": 37, "enemy_remaining": 1, "enemy_progress": 0.973, "dp_cost": 54}, "t": 874.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8816, "diff_mad": 70.77}, "t": 875.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 36, "enemy_total": 37, "enemy_remaining": 1, "enemy_progress": 0.973, "dp_cost": 55}, "t": 875.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8786, "diff_mad": 69.95}, "t": 876.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 36, "enemy_total": 37, "enemy_remaining": 1, "enemy_progress": 0.973, "dp_cost": 51, "deploy_limit": 4, "redeploy_cd_count": 6}, "t": 876.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 36, "enemy_total": 37, "enemy_remaining": 1, "enemy_progress": 0.973, "dp_cost": 55, "redeploy_cd_count": 5}, "t": 878.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 36, "enemy_total": 37, "enemy_remaining": 1, "enemy_progress": 0.973, "dp_cost": 58, "redeploy_cd_count": 4}, "t": 880.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 36, "enemy_total": 37, "enemy_remaining": 1, "enemy_progress": 0.973, "dp_cost": 62}, "t": 882.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 36, "enemy_total": 37, "enemy_remaining": 1, "enemy_progress": 0.973, "dp_cost": 55}, "t": 884.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8794, "diff_mad": 75.55}, "t": 885.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 36, "enemy_total": 37, "enemy_remaining": 1, "enemy_progress": 0.973, "dp_cost": 57}, "t": 885.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.8796, "diff_mad": 75.16}, "t": 886.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 36, "enemy_total": 37, "enemy_remaining": 1, "enemy_progress": 0.973, "dp_cost": 49}, "t": 886.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "roi_change", "fields": {"roi_name": "battlefield", "diff_ratio": 0.3319, "diff_mad": 36.81}, "t": 887.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_left", "text": "金", "conf": 0.8565, "diff_ratio": 0.3319}, "t": 887.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "top_hud", "text": "ENEITY 37/37", "conf": 0.8806, "diff_ratio": 0.3319}, "t": 887.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "center_banner", "text": "MISSION ACCOMPLISHED", "conf": 0.9928, "diff_ratio": 0.3319}, "t": 887.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_bar", "text": "△14 22 24 32 2.8 18.1 9.1", "conf": 0.9682, "diff_ratio": 0.3319}, "t": 887.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hit", "fields": {"roi_name": "bottom_right", "text": "50 剩余可放置角色：4 米34 38 9.1", "conf": 0.9599, "diff_ratio": 0.3319}, "t": 887.0}
+{"source": "capture_ocr", "game": "arknights", "kind": "ocr_hud", "fields": {"enemy_defeated": 37, "enemy_total": 37, "enemy_remaining": 0, "enemy_progress": 1.0, "dp_cost": 50}, "t": 887.0}

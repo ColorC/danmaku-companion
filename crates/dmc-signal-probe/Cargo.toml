@@ -1,0 +1,25 @@
+[package]
+name = "dmc-signal-probe"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "dmc-signal-probe"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+crossbeam-channel.workspace = true
+dmc-capture = { path = "../dmc-capture" }
+dmc-maa-plugin = { path = "../dmc-maa-plugin" }
+dmc-ocr = { path = "../dmc-ocr" }
+image.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+windows = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_System_Threading",
+] }

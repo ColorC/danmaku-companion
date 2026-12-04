@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04T00:00:00Z",
+  "seed_urls": [],
+  "sources": [
+    {
+      "name": "community-main",
+      "display_name": "弹幕伴玩社区主源（待发布占位）",
+      "description": "汇总明日方舟、崩坏：星穹铁道、绝区零、终末地、边狱巴士的剧情固定弹幕与公式化弹幕规则包；对外公开地址由业主发布后通过 known-update 刷新。",
+      "games": ["arknights", "starrail", "zzz", "endfield", "limbus"],
+      "git_url": "https://github.com/danmaku-companion/bucket-main.git",
+      "branch": "main",
+      "index_urls": [
+        "https://cdn.jsdelivr.net/gh/danmaku-companion/bucket-main@main/"
+      ],
+      "homepage": "https://github.com/danmaku-companion/bucket-main",
+      "status": "placeholder",
+      "note": "默认占位种子条目；未创建公开仓库。可使用 `dmc source known-update --from <本地文件或静态URL>` 刷新，或直接 `dmc source add <名字> <git仓库地址>` 订阅任意社区/自建源。"
+    },
+    {
+      "name": "formula-rules",
+      "display_name": "公式化弹幕规则精选源（待发布占位）",
+      "description": "纯文本轻量公式化弹幕规则与小表情包，全部直存 Git 仓库，支持社区 PR 直接投稿。",
+      "games": ["arknights", "starrail", "zzz", "endfield", "limbus", "generic"],
+      "git_url": "https://github.com/danmaku-companion/bucket-formula.git",
+      "branch": "main",
+      "index_urls": [
+        "https://cdn.jsdelivr.net/gh/danmaku-companion/bucket-formula@main/"
+      ],
+      "homepage": "https://github.com/danmaku-companion/bucket-formula",
+      "status": "placeholder",
+      "note": "默认占位种子条目；可随时通过 known-update 或直接添加自定义源替代。"
+    }
+  ]
+}

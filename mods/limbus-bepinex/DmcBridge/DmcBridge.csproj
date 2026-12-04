@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Build (after BepInEx 6 IL2CPP is installed and the game was launched once so that
+    BepInEx/interop is generated):
+      dotnet build -c Release -p:LimbusDir="<Limbus Company install dir>"
+    or set the LIMBUS_DIR environment variable and run dotnet build -c Release.
+    Copy bin/Release/DmcBridge.dll to <LimbusDir>\BepInEx\plugins\DmcBridge\.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <LimbusDir Condition="'$(LimbusDir)' == ''">$(LIMBUS_DIR)</LimbusDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx.Core"><HintPath>$(LimbusDir)\BepInEx\core\BepInEx.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BepInEx.Unity.IL2CPP"><HintPath>$(LimbusDir)\BepInEx\core\BepInEx.Unity.IL2CPP.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(LimbusDir)\BepInEx\core\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppInterop.Runtime"><HintPath>$(LimbusDir)\BepInEx\core\Il2CppInterop.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2Cppmscorlib"><HintPath>$(LimbusDir)\BepInEx\interop\Il2Cppmscorlib.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(LimbusDir)\BepInEx\interop\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <Target Name="RequireLimbusDir" BeforeTargets="ResolveAssemblyReferences" Condition="'$(LimbusDir)' == ''">
+    <Error Text="LimbusDir is not set. Pass -p:LimbusDir=&quot;&lt;Limbus Company install dir&gt;&quot; or set the LIMBUS_DIR environment variable." />
+  </Target>
+</Project>

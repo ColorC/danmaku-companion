@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "custom-triggers-demo",
+  "name": "自定义扳机示例包",
+  "version": "0.1.0",
+  "game": "generic",
+  "description": "演示 mod 推事件（--ingress）与只读内存扳机（--memory-config）驱动同一条规则链：拼点结果、内存 HP 阈值、mod 直推剧情锚点触发固定弹幕。",
+  "authors": [
+    "danmaku-companion"
+  ],
+  "license": "MIT OR Apache-2.0",
+  "sources": [
+    {
+      "title": "自制示例文本",
+      "note": "不含第三方素材"
+    }
+  ],
+  "tracks": {
+    "rules": "rules.json",
+    "fixed_danmaku": "fixed_danmaku.jsonl"
+  }
+}

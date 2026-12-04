@@ -1,0 +1,11 @@
+# 示例事件脚本：先放 6 句剧情台词，再打一局（开战、失败两次、通关）。dmc replay 按 t 秒推进。
+{"game": "generic", "kind": "story_line", "fields": {"story_id": "demo_last_train", "line_index": 1}, "t": 0.5}
+{"game": "generic", "kind": "story_line", "fields": {"story_id": "demo_last_train", "line_index": 2}, "t": 3.0}
+{"game": "generic", "kind": "story_line", "fields": {"story_id": "demo_last_train", "line_index": 3}, "t": 5.5}
+{"game": "generic", "kind": "story_line", "fields": {"story_id": "demo_last_train", "line_index": 4}, "t": 8.0}
+{"game": "generic", "kind": "story_line", "fields": {"story_id": "demo_last_train", "line_index": 5}, "t": 10.5}
+{"game": "generic", "kind": "story_line", "fields": {"story_id": "demo_last_train", "line_index": 6}, "t": 13.0}
+{"game": "generic", "kind": "battle_start", "fields": {"stage": "示例-1"}, "t": 16.0}
+{"game": "generic", "kind": "death", "fields": {"cause": "示例"}, "t": 19.0}
+{"game": "generic", "kind": "death", "fields": {"cause": "示例"}, "t": 22.0}
+{"game": "generic", "kind": "stage_clear", "fields": {"stars": 3}, "t": 25.0}

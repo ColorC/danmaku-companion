@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "demo-original-story",
+  "name": "示例：原创短剧情《末班车》伴玩包",
+  "game": "generic",
+  "kind": "mixed",
+  "story_or_mode": "原创示例·末班车",
+  "version": "1.0.0",
+  "description": "一段 6 句台词的原创短剧情，配原创剧情弹幕（按台词锚点回放）和三条公式化规则（开战、失败、通关）。全部文字为本项目原创，不含任何视频、音频或网站弹幕原文，用来演示内容包格式和 dmc replay。",
+  "authors": [
+    "danmaku-companion"
+  ],
+  "tags": [
+    "示例",
+    "原创"
+  ],
+  "license": "CC0-1.0",
+  "sources": [
+    {
+      "title": "原创示例内容",
+      "url": null,
+      "author": null,
+      "note": "台词与弹幕均为本项目自写，可随意复制改编"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "tier": "git",
+      "size": 998,
+      "sha256": "93b5e5d647a4ce41a8cc924e49a963bbea739de11623f099c4260d9df0e9afca",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/your-name/my-dmc-bucket@main/data/demo-original-story/README.md",
+        "https://raw.githubusercontent.com/your-name/my-dmc-bucket/main/data/demo-original-story/README.md"
+      ],
+      "git_path": "data/demo-original-story/README.md",
+      "manual_mirrors": [],
+      "extract": false,
+      "extract_dir": null,
+      "optional": false
+    },
+    {
+      "path": "demo-events.jsonl",
+      "tier": "git",
+      "size": 1129,
+      "sha256": "24237ca6405d05eecc2219dc56739182e9810f3aeb8759458a3ef2d01b1bc2e2",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/your-name/my-dmc-bucket@main/data/demo-original-story/demo-events.jsonl",
+        "https://raw.githubusercontent.com/your-name/my-dmc-bucket/main/data/demo-original-story/demo-events.jsonl"
+      ],
+      "git_path": "data/demo-original-story/demo-events.jsonl",
+      "manual_mirrors": [],
+      "extract": false,
+      "extract_dir": null,
+      "optional": false
+    },
+    {
+      "path": "fixed_danmaku.jsonl",
+      "tier": "git",
+      "size": 3295,
+      "sha256": "8e419a13c1ccec0a7c3e5e4f975aa8ccc1a6c707a9e7c7531566a68084359ea4",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/your-name/my-dmc-bucket@main/data/demo-original-story/fixed_danmaku.jsonl",
+        "https://raw.githubusercontent.com/your-name/my-dmc-bucket/main/data/demo-original-story/fixed_danmaku.jsonl"
+      ],
+      "git_path": "data/demo-original-story/fixed_danmaku.jsonl",
+      "manual_mirrors": [],
+      "extract": false,
+      "extract_dir": null,
+      "optional": false
+    },
+    {
+      "path": "manifest.json",
+      "tier": "git",
+      "size": 758,
+      "sha256": "a425fd5c3f194c8cd35e7c38ee2a5593c25cb49c1f2025ec3d472e00a1b5edec",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/your-name/my-dmc-bucket@main/data/demo-original-story/manifest.json",
+        "https://raw.githubusercontent.com/your-name/my-dmc-bucket/main/data/demo-original-story/manifest.json"
+      ],
+      "git_path": "data/demo-original-story/manifest.json",
+      "manual_mirrors": [],
+      "extract": false,
+      "extract_dir": null,
+      "optional": false
+    },
+    {
+      "path": "rules.json",
+      "tier": "git",
+      "size": 2771,
+      "sha256": "517a7f90dfc3d69e2c98e6a29ec3de7d39f66e9ba5369a829d3fdea1b8b26e17",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/your-name/my-dmc-bucket@main/data/demo-original-story/rules.json",
+        "https://raw.githubusercontent.com/your-name/my-dmc-bucket/main/data/demo-original-story/rules.json"
+      ],
+      "git_path": "data/demo-original-story/rules.json",
+      "manual_mirrors": [],
+      "extract": false,
+      "extract_dir": null,
+      "optional": false
+    }
+  ],
+  "manual_mirrors": []
+}

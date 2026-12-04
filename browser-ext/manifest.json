@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "弹幕伴玩 · 剧情弹幕叠加",
+  "version": "0.1.0",
+  "description": "在 B 站剧情视频上叠加同一段剧情在其他视频里的弹幕（按台词对齐，数据来自本机 dmc web-sync 服务）。",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1/*", "http://localhost/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.bilibili.com/video/*"],
+      "js": ["core/normalize.js", "core/layout.js", "core/timeline.js", "content/overlay.js", "content/ext-entry.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "name": "my-dmc-bucket",
+  "display_name": "我的弹幕伴玩源（模板）",
+  "description": "把这里改成你的源的介绍：收了哪些游戏、哪些剧情、哪些公式化规则。",
+  "homepage": "https://github.com/your-name/my-dmc-bucket",
+  "maintainers": [
+    "your-name"
+  ],
+  "packs_dir": "packs",
+  "packs": [
+    "packs/generic/demo-original-story.json"
+  ]
+}

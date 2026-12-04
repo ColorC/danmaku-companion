@@ -1,0 +1,21 @@
+[package]
+name = "dmc-custom-signal"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Custom trigger sources: loopback TCP JSON-lines ingress for mods/scripts, and a read-only ReadProcessMemory pointer-chain sampler"
+
+[dependencies]
+dmc-core.workspace = true
+dmc-signal.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+crossbeam-channel.workspace = true
+tracing.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows.workspace = true
+
+[[bin]]
+name = "dmc-memtest-target"
+path = "src/bin/memtest_target.rs"

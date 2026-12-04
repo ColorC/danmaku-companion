@@ -1,0 +1,198 @@
+[
+  {
+    "id": "battle_bgm",
+    "name": "开战背景音乐",
+    "description": "进入战斗时播放轻量合成 BGM 垫底（供演示台词压低 BGM）",
+    "event_kinds": ["battle_start"],
+    "conditions": [],
+    "probability": 1.0,
+    "cooldown_secs": 0.0,
+    "dedup": { "type": "once_per_session" },
+    "priority": 10,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "audio",
+        "track": "bgm",
+        "asset": "assets/bgm_loop.wav",
+        "volume_db": -14.0,
+        "looping": true
+      },
+      {
+        "kind": "danmaku",
+        "text": "开打啦！这把稳过的（立 flag）",
+        "mode": "scroll",
+        "color": "#FFFFFF",
+        "font_size": 21.0,
+        "delay_secs": 0.0
+      }
+    ]
+  },
+  {
+    "id": "low_hp_warning",
+    "name": "残血阈值预警",
+    "description": "血量首次跌破 25% 时触发预警（首帧建基线防误触）",
+    "event_kinds": ["hp_change", "state_sync"],
+    "conditions": [
+      {
+        "type": "threshold_crossed",
+        "field": "hp_ratio",
+        "direction": "below",
+        "threshold": 0.25
+      }
+    ],
+    "probability": 1.0,
+    "cooldown_secs": 8.0,
+    "priority": 20,
+    "enabled": true,
+    "seed_on_first_feed": true,
+    "actions": [
+      {
+        "kind": "danmaku",
+        "text": "血条见底啦！快开技能奶一口！",
+        "mode": "top",
+        "color": "#FF6B6B",
+        "font_size": 23.0,
+        "delay_secs": 0.0,
+        "duration_secs": 3.5
+      },
+      {
+        "kind": "danmaku",
+        "text": "丝血名场面预定",
+        "mode": "scroll",
+        "color": "#FFD700",
+        "font_size": 21.0,
+        "delay_secs": 0.15
+      }
+    ]
+  },
+  {
+    "id": "death_laugh_combo",
+    "name": "死亡爆笑连招",
+    "description": "角色死亡时播放合成笑声音效、弹出透明笑脸表情图并刷出一波弹幕",
+    "event_kinds": ["death"],
+    "conditions": [],
+    "probability": 1.0,
+    "cooldown_secs": 1.5,
+    "priority": 50,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "audio",
+        "track": "sfx",
+        "asset": "assets/laugh.wav",
+        "volume_db": -2.0,
+        "delay_secs": 0.0
+      },
+      {
+        "kind": "image",
+        "asset": "assets/laugh.png",
+        "placement": { "type": "corner", "corner": "bottom_right", "margin_px": 28.0 },
+        "width": 112.0,
+        "height": 112.0,
+        "duration_secs": 4.2,
+        "delay_secs": 0.0,
+        "opacity": 0.96
+      },
+      {
+        "kind": "image",
+        "asset": "assets/laugh.png",
+        "placement": { "type": "scroll" },
+        "width": 58.0,
+        "height": 58.0,
+        "duration_secs": 5.5,
+        "delay_secs": 0.15,
+        "opacity": 0.95
+      },
+      {
+        "kind": "danmaku",
+        "text": "哈哈哈 又被 {cause} 带走了！（第 {death_count} 死）",
+        "mode": "top",
+        "color": "#FFD700",
+        "font_size": 24.0,
+        "delay_secs": 0.0,
+        "duration_secs": 4.0
+      },
+      {
+        "kind": "danmaku",
+        "text": "草，经典的零帧起手直接暴毙",
+        "mode": "scroll",
+        "color": "#FFFFFF",
+        "font_size": 21.0,
+        "delay_secs": 0.05
+      },
+      {
+        "kind": "danmaku",
+        "text": "233333 笑声虽迟但到",
+        "mode": "scroll",
+        "color": "#66F0FF",
+        "font_size": 21.0,
+        "delay_secs": 0.25
+      },
+      {
+        "kind": "danmaku",
+        "text": "经典复刻：刚才谁说稳过的？",
+        "mode": "bottom",
+        "color": "#FF9E80",
+        "font_size": 22.0,
+        "delay_secs": 0.20,
+        "duration_secs": 3.8
+      }
+    ]
+  },
+  {
+    "id": "death_streak_tease",
+    "name": "连死吐槽",
+    "description": "连续两次死亡触发额外调侃弹幕",
+    "event_kinds": ["death"],
+    "conditions": [
+      {
+        "type": "consecutive_events",
+        "kind": "death",
+        "min_streak": 2,
+        "break_on": ["stage_clear"]
+      }
+    ],
+    "probability": 1.0,
+    "cooldown_secs": 3.0,
+    "priority": 40,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "danmaku",
+        "text": "连跪 {death_count} 把了，建议先喝口水换个轴",
+        "mode": "scroll",
+        "color": "#FF80AB",
+        "font_size": 21.0,
+        "delay_secs": 0.1
+      }
+    ]
+  },
+  {
+    "id": "stage_clear_celebrate",
+    "name": "通关庆祝",
+    "description": "通关时播放胜利提示音与庆祝弹幕",
+    "event_kinds": ["stage_clear"],
+    "conditions": [],
+    "probability": 1.0,
+    "cooldown_secs": 2.0,
+    "priority": 30,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "audio",
+        "track": "sfx",
+        "asset": "assets/chime.wav",
+        "volume_db": -3.0
+      },
+      {
+        "kind": "danmaku",
+        "text": "过啦！！好起来了！！",
+        "mode": "top",
+        "color": "#69F0AE",
+        "font_size": 24.0,
+        "duration_secs": 3.5
+      }
+    ]
+  }
+]

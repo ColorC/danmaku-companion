@@ -1,0 +1,10 @@
+[package]
+name = "dmc-signal"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Signal source traits for producing unified dmc-core Events (implemented by external crates)"
+
+[dependencies]
+dmc-core.workspace = true
+thiserror.workspace = true

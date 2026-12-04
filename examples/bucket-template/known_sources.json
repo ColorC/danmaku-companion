@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04T00:00:00Z",
+  "seed_urls": [],
+  "sources": [
+    {
+      "name": "friend-bucket",
+      "display_name": "朋友的源（示例）",
+      "description": "在这里推荐你信得过的其他源。订阅了你的源的人运行 dmc source known-update 就会看到它。",
+      "games": [
+        "generic"
+      ],
+      "git_url": "https://github.com/your-friend/their-dmc-bucket.git",
+      "branch": "main",
+      "index_urls": [
+        "https://cdn.jsdelivr.net/gh/your-friend/their-dmc-bucket@main/"
+      ],
+      "status": "placeholder",
+      "note": "模板里的示例条目，换成真实地址或删掉"
+    }
+  ]
+}

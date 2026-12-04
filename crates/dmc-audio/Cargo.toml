@@ -1,0 +1,12 @@
+[package]
+name = "dmc-audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Low-latency 3-track audio mixer (SFX, BGM, Voice with BGM ducking) powered by kira"
+
+[dependencies]
+dmc-core.workspace = true
+kira.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

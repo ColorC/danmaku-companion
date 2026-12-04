@@ -1,0 +1,11 @@
+{
+  "id": "example",
+  "game": "mygame",
+  "process": "MyGame.exe",
+  "interval_ms": 200,
+  "fields": [
+    {"name": "stage", "base_offset": "0x1A2B30", "type": "i32"},
+    {"name": "hp", "module": "GameAssembly.dll", "base_offset": "0x3F00010", "offsets": ["0xB8", "0x0", "0x40"], "type": "i32"},
+    {"name": "boss", "base_offset": "0x1A2B40", "offsets": ["0x18"], "type": "utf16", "max_len": 32, "event_kind": "boss_name"}
+  ]
+}

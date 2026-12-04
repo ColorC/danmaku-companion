@@ -1,0 +1,10 @@
+target/
+data/
+/models/
+*.onnx
+*.m4s
+*.part
+*.pdb
+__pycache__/
+out/
+!examples/bucket-template/data/

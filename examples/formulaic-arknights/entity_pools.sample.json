@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "game": "arknights",
+  "source": "compact sample entity pools (full pools generated into data/entity_pools/)",
+  "pools": {
+    "operator": {
+      "阿米娅": [
+        {
+          "text": "兔兔qwq",
+          "weight": 1.6,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "等阿米娅",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "阿米娅呢",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "阿米娅！",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        }
+      ],
+      "银灰": [
+        {
+          "text": "银灰！",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "真银斩！",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "银老板！",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "雪境银灰",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        }
+      ],
+      "伊内丝": [
+        {
+          "text": "伊内丝增加容错",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "伊内丝铺地板！",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "伊内丝又来上分了",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "伊内丝好铺地板……",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        }
+      ],
+      "齐尔查克": [
+        {
+          "text": "齐神",
+          "weight": 2.49,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "齐神！",
+          "weight": 2.41,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "齐神？",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "齐神到了",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        }
+      ],
+      "古米": [
+        {
+          "text": "全靠古米奶人是吧",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "古米：多吃点多吃点",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "古米我从头站到尾的地面",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "实际上哥利亚抬手巨慢还不免晕，古米有点攻速就能屈死",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        }
+      ]
+    },
+    "stage": {
+      "CC": [
+        {
+          "text": "打合约呢？",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "《危机合约》",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "危机合约后遗症……",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "我的天啊合约强大人",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        }
+      ],
+      "JT8-3": [
+        {
+          "text": "塔rua",
+          "weight": 1.99,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "除了火雨",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "塔rua拉",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        },
+        {
+          "text": "黑蛇的刀会发光",
+          "weight": 1.38,
+          "mode": "scroll",
+          "color": "#FFFFFF",
+          "font_size": 22.0,
+          "delay_secs": 0.0
+        }
+      ]
+    }
+  }
+}

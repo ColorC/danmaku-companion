@@ -1,0 +1,15 @@
+{"source":"capture_ocr","game":"zzz","kind":"ocr_hud","fields":{"hp_ratio":1.0,"stun_pct":0.0,"corruption_count":1,"remaining_secs":180.0},"t":1.0}
+{"source":"capture_ocr","game":"zzz","kind":"ocr_hit","fields":{"roi_name":"center_combat","text":"选择鸣徽 护盾套组 催化","conf":0.97},"t":8.0}
+{"source":"capture_ocr","game":"zzz","kind":"ocr_hit","fields":{"roi_name":"center_combat","text":"休息区 邦布商人 齿轮硬币 1650 刷新","conf":0.96},"t":22.0}
+{"source":"capture_ocr","game":"zzz","kind":"ocr_hud","fields":{"corruption_count":3},"t":40.0}
+{"source":"capture_ocr","game":"zzz","kind":"ocr_hit","fields":{"roi_name":"top_right_boss","text":"枯败花圃 尼尼微 以太活性 11","conf":0.98},"t":55.0}
+{"source":"capture_ocr","game":"zzz","kind":"roi_change","fields":{"roi_name":"center_combat","diff_ratio":0.40,"diff_mad":33.0},"t":62.0}
+{"source":"capture_ocr","game":"zzz","kind":"roi_change","fields":{"roi_name":"center_combat","diff_ratio":0.42,"diff_mad":36.0},"t":63.5}
+{"source":"capture_ocr","game":"zzz","kind":"roi_change","fields":{"roi_name":"center_combat","diff_ratio":0.39,"diff_mad":31.5},"t":65.0}
+{"source":"capture_ocr","game":"zzz","kind":"roi_change","fields":{"roi_name":"center_combat","diff_ratio":0.44,"diff_mad":39.2},"t":66.5}
+{"source":"capture_ocr","game":"zzz","kind":"ocr_hud","fields":{"stun_pct":100.0},"t":75.0}
+{"source":"capture_ocr","game":"zzz","kind":"ocr_hit","fields":{"roi_name":"center_combat","text":"终结技 极性紊乱 决算","conf":0.96},"t":82.0}
+{"source":"capture_ocr","game":"zzz","kind":"ocr_hud","fields":{"hp_ratio":0.18},"t":105.0}
+{"source":"capture_ocr","game":"zzz","kind":"ocr_hud","fields":{"remaining_secs":12.0},"t":168.0}
+{"source":"capture_ocr","game":"zzz","kind":"ocr_hit","fields":{"roi_name":"center_combat","text":"战斗胜利 评价 S 委托完成","conf":0.99},"t":179.0}
+{"source":"capture_ocr","game":"zzz","kind":"ocr_hit","fields":{"roi_name":"center_combat","text":"战斗失败 重新挑战","conf":0.98},"t":210.0}

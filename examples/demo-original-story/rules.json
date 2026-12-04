@@ -1,0 +1,125 @@
+[
+  {
+    "id": "demo_battle_start",
+    "name": "开战打气",
+    "description": "进入战斗时刷几条打气弹幕（每局一次）",
+    "event_kinds": [
+      "battle_start"
+    ],
+    "conditions": [],
+    "probability": 1.0,
+    "cooldown_secs": 0.0,
+    "priority": 10,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "danmaku",
+        "text": "开打开打",
+        "mode": "scroll",
+        "color": "#FFFFFF",
+        "font_size": 22.0,
+        "delay_secs": 0.0
+      },
+      {
+        "kind": "danmaku",
+        "text": "这关 {stage} 我卡了一晚上",
+        "mode": "scroll",
+        "color": "#FFFFFF",
+        "font_size": 22.0,
+        "delay_secs": 0.4
+      },
+      {
+        "kind": "danmaku",
+        "text": "前排围观",
+        "mode": "top",
+        "color": "#7CFFB2",
+        "font_size": 22.0,
+        "delay_secs": 0.8,
+        "duration_secs": 3.0
+      }
+    ],
+    "dedup": {
+      "type": "once_per_session"
+    }
+  },
+  {
+    "id": "demo_death",
+    "name": "失败吐槽",
+    "description": "任务失败或角色倒下时吐槽，带上第几次失败",
+    "event_kinds": [
+      "death"
+    ],
+    "conditions": [],
+    "probability": 1.0,
+    "cooldown_secs": 1.5,
+    "priority": 50,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "danmaku",
+        "text": "啊这",
+        "mode": "scroll",
+        "color": "#FFFFFF",
+        "font_size": 22.0,
+        "delay_secs": 0.0
+      },
+      {
+        "kind": "danmaku",
+        "text": "第 {death_count} 次了",
+        "mode": "top",
+        "color": "#FFD54F",
+        "font_size": 22.0,
+        "delay_secs": 0.2,
+        "duration_secs": 3.5
+      },
+      {
+        "kind": "danmaku",
+        "text": "问题不大，再来",
+        "mode": "scroll",
+        "color": "#FFFFFF",
+        "font_size": 22.0,
+        "delay_secs": 0.5
+      }
+    ]
+  },
+  {
+    "id": "demo_clear",
+    "name": "通关庆祝",
+    "description": "通关时刷庆祝弹幕",
+    "event_kinds": [
+      "stage_clear"
+    ],
+    "conditions": [],
+    "probability": 1.0,
+    "cooldown_secs": 5.0,
+    "priority": 40,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "danmaku",
+        "text": "过了！",
+        "mode": "top",
+        "color": "#7CFFB2",
+        "font_size": 22.0,
+        "delay_secs": 0.0,
+        "duration_secs": 3.5
+      },
+      {
+        "kind": "danmaku",
+        "text": "{stars} 星，可以收工了",
+        "mode": "scroll",
+        "color": "#FFFFFF",
+        "font_size": 22.0,
+        "delay_secs": 0.3
+      },
+      {
+        "kind": "danmaku",
+        "text": "鼓掌",
+        "mode": "scroll",
+        "color": "#FFFFFF",
+        "font_size": 22.0,
+        "delay_secs": 0.6
+      }
+    ]
+  }
+]

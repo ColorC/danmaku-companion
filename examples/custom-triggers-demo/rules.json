@@ -1,0 +1,125 @@
+[
+  {
+    "id": "mod_clash_win",
+    "name": "mod 推送：拼点赢",
+    "description": "mod 推 limbus.battle.clash 且 result=win。",
+    "event_kinds": [
+      "limbus.battle.clash"
+    ],
+    "conditions": [
+      {
+        "type": "field",
+        "field": "result",
+        "source": "event",
+        "op": "eq",
+        "value": "win"
+      }
+    ],
+    "probability": 1.0,
+    "cooldown_secs": 0.0,
+    "priority": 20,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "danmaku",
+        "text": "拼点赢了！{speaker} 稳住",
+        "mode": "scroll",
+        "color": "#FFFFFF",
+        "font_size": 21.0,
+        "delay_secs": 0.0
+      }
+    ]
+  },
+  {
+    "id": "mod_clash_lose",
+    "name": "mod 推送：拼点输",
+    "description": "mod 推 limbus.battle.clash 且 result=lose。",
+    "event_kinds": [
+      "limbus.battle.clash"
+    ],
+    "conditions": [
+      {
+        "type": "field",
+        "field": "result",
+        "source": "event",
+        "op": "eq",
+        "value": "lose"
+      }
+    ],
+    "probability": 1.0,
+    "cooldown_secs": 0.0,
+    "priority": 20,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "danmaku",
+        "text": "拼点输了，45 理智警告",
+        "mode": "scroll",
+        "color": "#FF6B6B",
+        "font_size": 21.0,
+        "delay_secs": 0.0
+      }
+    ]
+  },
+  {
+    "id": "mem_hp_low",
+    "name": "内存扳机：HP 跌破 30",
+    "description": "只读内存读到 hp 从 30 以上跌到 30 以下。",
+    "event_kinds": [
+      "mem.hp"
+    ],
+    "conditions": [
+      {
+        "type": "threshold_crossed",
+        "field": "hp",
+        "direction": "below",
+        "threshold": 30.0
+      }
+    ],
+    "probability": 1.0,
+    "cooldown_secs": 0.0,
+    "priority": 30,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "danmaku",
+        "text": "血线告急（内存读到 HP={hp}）",
+        "mode": "top",
+        "color": "#FFD700",
+        "font_size": 21.0,
+        "delay_secs": 0.0
+      }
+    ]
+  },
+  {
+    "id": "mem_stage_changed",
+    "name": "内存扳机：关卡号变化",
+    "description": "只读内存读到 stage 变化（首次读数不算）。",
+    "event_kinds": [
+      "mem.stage"
+    ],
+    "conditions": [
+      {
+        "type": "field",
+        "field": "prev",
+        "source": "event",
+        "op": "ne",
+        "value": null
+      }
+    ],
+    "probability": 1.0,
+    "cooldown_secs": 0.0,
+    "priority": 10,
+    "enabled": true,
+    "actions": [
+      {
+        "kind": "danmaku",
+        "text": "进入第 {stage} 关",
+        "mode": "scroll",
+        "color": "#FFFFFF",
+        "font_size": 21.0,
+        "delay_secs": 0.0
+      }
+    ]
+  }
+]
