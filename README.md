@@ -89,9 +89,9 @@ powershell -ExecutionPolicy Bypass -File "$app\scripts\download-ocr-models.ps1" 
 # 看有哪些游戏区域预设
 dmc-console live --list-presets
 
-# 明日方舟战斗 + 公式化弹幕 + 失败就笑
+# 明日方舟战斗 + 失败就笑（公式化规则包自己写或订阅别人的，格式见「内容包」）
 dmc live --source standalone --preset arknights-battle `
-  --pack "$app\examples\formulaic-arknights" --pack "$app\examples\laugh-on-death" `
+  --pack "$app\examples\laugh-on-death" `
   --model-dir "$env:LOCALAPPDATA\danmaku-companion\models\ppocrv5" `
   --follow-process Arknights.exe --settings
 ```
@@ -104,7 +104,7 @@ dmc live --source standalone --preset arknights-battle `
 
 ```powershell
 dmc live --source maa --preset endfield-maa `
-  --pack "$app\examples\maa-endfield-daily" --pack "$app\examples\formulaic-endfield" `
+  --pack "$app\examples\maa-endfield-daily" `
   --follow-process Endfield.exe
 ```
 
@@ -185,7 +185,6 @@ assets/                图片、音效
 | `demo-original-story` | 原创短剧情《末班车》：剧情弹幕 + 三条公式化规则 + 一段事件脚本，开箱能跑 |
 | `sample-pack` | 程序合成的音效、BGM、配音和表情图，演示三路混音和压低 BGM |
 | `laugh-on-death` | 失败就笑：真正结算失败时放笑声、弹表情图和弹幕（确认撤退的弹框不会误触发）。附带的是合成占位素材，想换成自己的表情包按它的 README 换 |
-| `formulaic-arknights` 等 | 明日方舟、终末地、崩铁货币战争、绝区零、边狱巴士的公式化规则包，附回放用的事件脚本。规则里的短句来自公开视频的观众弹幕，`manifest.json` 的 `sources` 列了出处视频和 UP 主 |
 | `custom-triggers-demo` | 自定义扳机示例：外部推来的剧情锚点、拼点结果、内存读到的血量和关卡变化 |
 | `bucket-template` | 内容源模板，见下一节 |
 

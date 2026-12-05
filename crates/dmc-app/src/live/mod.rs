@@ -475,7 +475,6 @@ fn load_optional_entity_resolver(
     if game == "arknights" {
         for cand in [
             Path::new("data/entity_pools/arknights_entity_aliases.json"),
-            Path::new("examples/formulaic-arknights/entity_catalog.sample.json"),
         ] {
             if cand.is_file() {
                 info!("auto-loaded entity catalog from '{}'", cand.display());

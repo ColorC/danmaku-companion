@@ -16,11 +16,10 @@
 ## 搭配 `dmc live` 使用
 
 ```powershell
-# 与明日方舟战斗公式化规则包叠加运行（standalone 模式）
+# 明日方舟战斗，standalone 模式（可再叠加自己的规则包）
 .\target\x86_64-pc-windows-msvc\release\dmc.exe live `
   --source standalone `
   --preset arknights-battle `
-  --pack examples\formulaic-arknights `
   --pack examples\laugh-on-death `
   --model-dir models\ppocrv5
 ```

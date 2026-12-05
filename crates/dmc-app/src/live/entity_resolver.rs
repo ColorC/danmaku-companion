@@ -77,7 +77,7 @@ struct StageCatalogEntry {
     aliases: Vec<String>,
 }
 
-/// Fast in-memory entity lookup table loaded from `entity_catalog.sample.json`
+/// Fast in-memory entity lookup table loaded from an entity catalog JSON (`--entity-catalog`)
 /// or full `data/entity_pools/arknights_entity_aliases.json`.
 #[derive(Debug, Clone, Default)]
 pub struct EntityResolver {
